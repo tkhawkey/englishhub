@@ -1,0 +1,8663 @@
+{
+  "_about": "Fill the Gap sentences. options[0] is the answer; the page shuffles them. choiceOnly items are always multiple choice.",
+  "gapItems": [
+    {
+      "id": "cut-p1",
+      "verbId": "cut",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Yesterday, Mum ____ (cut) my hair in the kitchen.",
+      "answer": "cut",
+      "options": [
+        "cut",
+        "cutted",
+        "cuts"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "cut-p2",
+      "verbId": "cut",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last week, our class ____ (cut) out paper snowflakes for the windows.",
+      "answer": "cut",
+      "options": [
+        "cut",
+        "cutted",
+        "cuts"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "cut-p3",
+      "verbId": "cut",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Two days ago, Leo ____ (cut) his finger on a sheet of paper.",
+      "answer": "cut",
+      "options": [
+        "cut",
+        "cutted",
+        "cuts"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "cut-pp1",
+      "verbId": "cut",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "Grandpa has ____ (cut) the grass in the garden.",
+      "answer": "cut",
+      "options": [
+        "cut",
+        "cutted",
+        "cuts"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "cut-pp2",
+      "verbId": "cut",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "The birthday cake was ____ (cut) into twelve slices.",
+      "answer": "cut",
+      "options": [
+        "cut",
+        "cutted",
+        "cuts"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "put-p1",
+      "verbId": "put",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last night, Zara ____ (put) her school bag by the front door.",
+      "answer": "put",
+      "options": [
+        "put",
+        "putted",
+        "puts"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "put-p2",
+      "verbId": "put",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Yesterday, the teacher ____ (put) our paintings on the wall.",
+      "answer": "put",
+      "options": [
+        "put",
+        "putted",
+        "puts"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "put-p3",
+      "verbId": "put",
+      "tense": "past",
+      "level": 1,
+      "sentence": "This morning, I ____ (put) on my warmest hat.",
+      "answer": "put",
+      "options": [
+        "put",
+        "putted",
+        "puts"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "put-pp1",
+      "verbId": "put",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "Have you ____ (put) your name on your work?",
+      "answer": "put",
+      "options": [
+        "put",
+        "putted",
+        "puts"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "put-pp2",
+      "verbId": "put",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "The plates were ____ (put) away in the cupboard.",
+      "answer": "put",
+      "options": [
+        "put",
+        "putted",
+        "puts"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "hit-p1",
+      "verbId": "hit",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last Saturday, Oskar ____ (hit) the ball over the fence.",
+      "answer": "hit",
+      "options": [
+        "hit",
+        "hitted",
+        "hits"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "hit-p2",
+      "verbId": "hit",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Yesterday, a big wave ____ (hit) our sandcastle.",
+      "answer": "hit",
+      "options": [
+        "hit",
+        "hitted",
+        "hits"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "hit-p3",
+      "verbId": "hit",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Two weeks ago, a strong wind ____ (hit) the old oak tree in the park.",
+      "answer": "hit",
+      "options": [
+        "hit",
+        "hitted",
+        "hits"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "hit-pp1",
+      "verbId": "hit",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "Nina has ____ (hit) the target three times.",
+      "answer": "hit",
+      "options": [
+        "hit",
+        "hitted",
+        "hits"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "hit-pp2",
+      "verbId": "hit",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "The ball was ____ (hit) high into the air.",
+      "answer": "hit",
+      "options": [
+        "hit",
+        "hitted",
+        "hits"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "let-p1",
+      "verbId": "let",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last weekend, Dad ____ (let) us stay up late to watch the stars.",
+      "answer": "let",
+      "options": [
+        "let",
+        "letted",
+        "lets"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "let-p2",
+      "verbId": "let",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Yesterday, the coach ____ (let) Priya be the team captain.",
+      "answer": "let",
+      "options": [
+        "let",
+        "letted",
+        "lets"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "let-p3",
+      "verbId": "let",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Two days ago, Grandma ____ (let) me feed her chickens.",
+      "answer": "let",
+      "options": [
+        "let",
+        "letted",
+        "lets"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "let-pp1",
+      "verbId": "let",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "The teacher has ____ (let) us choose our own groups.",
+      "answer": "let",
+      "options": [
+        "let",
+        "letted",
+        "lets"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "let-pp2",
+      "verbId": "let",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "Has your mum ____ (let) you ride your bike to school?",
+      "answer": "let",
+      "options": [
+        "let",
+        "letted",
+        "lets"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "set-p1",
+      "verbId": "set",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last night, Sami ____ (set) his alarm for seven o'clock.",
+      "answer": "set",
+      "options": [
+        "set",
+        "setted",
+        "sets"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "set-p2",
+      "verbId": "set",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Yesterday, our class ____ (set) up the hall for the concert.",
+      "answer": "set",
+      "options": [
+        "set",
+        "setted",
+        "sets"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "set-p3",
+      "verbId": "set",
+      "tense": "past",
+      "level": 1,
+      "sentence": "An hour ago, the sun ____ (set) behind the hills.",
+      "answer": "set",
+      "options": [
+        "set",
+        "setted",
+        "sets"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "set-pp1",
+      "verbId": "set",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "Ella has ____ (set) the table for dinner.",
+      "answer": "set",
+      "options": [
+        "set",
+        "setted",
+        "sets"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "set-pp2",
+      "verbId": "set",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "The test was ____ (set) for Friday morning.",
+      "answer": "set",
+      "options": [
+        "set",
+        "setted",
+        "sets"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "shut-p1",
+      "verbId": "shut",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last night, I ____ (shut) the window because of the rain.",
+      "answer": "shut",
+      "options": [
+        "shut",
+        "shutted",
+        "shuts"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "shut-p2",
+      "verbId": "shut",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Yesterday, the library ____ (shut) early.",
+      "answer": "shut",
+      "options": [
+        "shut",
+        "shutted",
+        "shuts"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "shut-p3",
+      "verbId": "shut",
+      "tense": "past",
+      "level": 1,
+      "sentence": "A minute ago, the wind ____ (shut) the door with a bang.",
+      "answer": "shut",
+      "options": [
+        "shut",
+        "shutted",
+        "shuts"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "shut-pp1",
+      "verbId": "shut",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "Have you ____ (shut) the gate behind you?",
+      "answer": "shut",
+      "options": [
+        "shut",
+        "shutted",
+        "shuts"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "shut-pp2",
+      "verbId": "shut",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "The shop was ____ (shut) all day on Sunday.",
+      "answer": "shut",
+      "options": [
+        "shut",
+        "shutted",
+        "shuts"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "hurt-p1",
+      "verbId": "hurt",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Last week, Marek ____ (hurt) his ankle in PE.",
+      "answer": "hurt",
+      "options": [
+        "hurt",
+        "hurted",
+        "hurts"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "hurt-p2",
+      "verbId": "hurt",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Yesterday, my new shoes ____ (hurt) my feet.",
+      "answer": "hurt",
+      "options": [
+        "hurt",
+        "hurted",
+        "hurts"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "hurt-p3",
+      "verbId": "hurt",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Two days ago, Aiko ____ (hurt) her thumb on the climbing frame.",
+      "answer": "hurt",
+      "options": [
+        "hurt",
+        "hurted",
+        "hurts"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "hurt-pp1",
+      "verbId": "hurt",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "Luckily, nobody was ____ (hurt) in the accident.",
+      "answer": "hurt",
+      "options": [
+        "hurt",
+        "hurted",
+        "hurts"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "hurt-pp2",
+      "verbId": "hurt",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "Felix has ____ (hurt) his back lifting a heavy box.",
+      "answer": "hurt",
+      "options": [
+        "hurt",
+        "hurted",
+        "hurts"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "cost-p1",
+      "verbId": "cost",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Last year, our school trip ____ (cost) twenty euros.",
+      "answer": "cost",
+      "options": [
+        "cost",
+        "costed",
+        "costs"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "cost-p2",
+      "verbId": "cost",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Yesterday, a bag of apples ____ (cost) two euros at the market.",
+      "answer": "cost",
+      "options": [
+        "cost",
+        "costed",
+        "costs"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "cost-p3",
+      "verbId": "cost",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Last month, the new football ____ (cost) fifteen euros.",
+      "answer": "cost",
+      "options": [
+        "cost",
+        "costed",
+        "costs"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "cost-pp1",
+      "verbId": "cost",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "The repairs have ____ (cost) more than we expected.",
+      "answer": "cost",
+      "options": [
+        "cost",
+        "costed",
+        "costs"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "cost-pp2",
+      "verbId": "cost",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "The new roof has ____ (cost) a lot of money.",
+      "answer": "cost",
+      "options": [
+        "cost",
+        "costed",
+        "costs"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "spread-p1",
+      "verbId": "spread",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Yesterday, Hana ____ (spread) butter on her toast.",
+      "answer": "spread",
+      "options": [
+        "spread",
+        "spreaded",
+        "spreads"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "spread-p2",
+      "verbId": "spread",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Last spring, the news ____ (spread) quickly around the school.",
+      "answer": "spread",
+      "options": [
+        "spread",
+        "spreaded",
+        "spreads"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "spread-p3",
+      "verbId": "spread",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Last night, a thick fog ____ (spread) over the river.",
+      "answer": "spread",
+      "options": [
+        "spread",
+        "spreaded",
+        "spreads"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "spread-pp1",
+      "verbId": "spread",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "The farmer has ____ (spread) seeds across the field.",
+      "answer": "spread",
+      "options": [
+        "spread",
+        "spreaded",
+        "spreads"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "spread-pp2",
+      "verbId": "spread",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "The picnic blanket was ____ (spread) out on the grass.",
+      "answer": "spread",
+      "options": [
+        "spread",
+        "spreaded",
+        "spreads"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "burst-p1",
+      "verbId": "burst",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Yesterday, my balloon ____ (burst) with a loud pop.",
+      "answer": "burst",
+      "options": [
+        "burst",
+        "bursted",
+        "bursts"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "burst-p2",
+      "verbId": "burst",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Last night, the river ____ (burst) its banks after the storm.",
+      "answer": "burst",
+      "options": [
+        "burst",
+        "bursted",
+        "bursts"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "burst-p3",
+      "verbId": "burst",
+      "tense": "past",
+      "level": 2,
+      "sentence": "At the party last Saturday, Kofi ____ (burst) out laughing.",
+      "answer": "burst",
+      "options": [
+        "burst",
+        "bursted",
+        "bursts"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "burst-pp1",
+      "verbId": "burst",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "Oh no, the bag of flour has ____ (burst)!",
+      "answer": "burst",
+      "options": [
+        "burst",
+        "bursted",
+        "bursts"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "burst-pp2",
+      "verbId": "burst",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "One of the bubbles has ____ (burst) on my nose.",
+      "answer": "burst",
+      "options": [
+        "burst",
+        "bursted",
+        "bursts"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bring-p1",
+      "verbId": "bring",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Yesterday, Lucia ____ (bring) her pet rabbit to school.",
+      "answer": "brought",
+      "options": [
+        "brought",
+        "bringed",
+        "bring"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bring-p2",
+      "verbId": "bring",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last week, Grandpa ____ (bring) us a basket of plums.",
+      "answer": "brought",
+      "options": [
+        "brought",
+        "bringed",
+        "bring"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bring-p3",
+      "verbId": "bring",
+      "tense": "past",
+      "level": 1,
+      "sentence": "This morning, I ____ (bring) my swimming kit by mistake.",
+      "answer": "brought",
+      "options": [
+        "brought",
+        "bringed",
+        "bring"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bring-pp1",
+      "verbId": "bring",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "Have you ____ (bring) a coat today?",
+      "answer": "brought",
+      "options": [
+        "brought",
+        "bringed",
+        "bring"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bring-pp2",
+      "verbId": "bring",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "The books were ____ (bring) back to the library on time.",
+      "answer": "brought",
+      "options": [
+        "brought",
+        "bringed",
+        "bring"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "buy-p1",
+      "verbId": "buy",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last Saturday, Dad ____ (buy) a new bike.",
+      "answer": "bought",
+      "options": [
+        "bought",
+        "buyed",
+        "buy"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "buy-p2",
+      "verbId": "buy",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Yesterday, we ____ (buy) fresh bread from the bakery.",
+      "answer": "bought",
+      "options": [
+        "bought",
+        "buyed",
+        "buy"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "buy-p3",
+      "verbId": "buy",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Two weeks ago, Priya ____ (buy) a birthday card for her sister.",
+      "answer": "bought",
+      "options": [
+        "bought",
+        "buyed",
+        "buy"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "buy-pp1",
+      "verbId": "buy",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "Mum has ____ (buy) tickets for the puppet show.",
+      "answer": "bought",
+      "options": [
+        "bought",
+        "buyed",
+        "buy"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "buy-pp2",
+      "verbId": "buy",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "These pencils were ____ (buy) for the art club.",
+      "answer": "bought",
+      "options": [
+        "bought",
+        "buyed",
+        "buy"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "think-p1",
+      "verbId": "think",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Yesterday, Max ____ (think) of a great idea for our story.",
+      "answer": "thought",
+      "options": [
+        "thought",
+        "thinked",
+        "think"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "think-p2",
+      "verbId": "think",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Two days ago, the class ____ (think) hard about the riddle.",
+      "answer": "thought",
+      "options": [
+        "thought",
+        "thinked",
+        "think"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "think-p3",
+      "verbId": "think",
+      "tense": "past",
+      "level": 1,
+      "sentence": "This morning, Ivo ____ (think) the plastic spider was real.",
+      "answer": "thought",
+      "options": [
+        "thought",
+        "thinked",
+        "think"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "think-pp1",
+      "verbId": "think",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "Have you ____ (think) about what to write?",
+      "answer": "thought",
+      "options": [
+        "thought",
+        "thinked",
+        "think"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "think-pp2",
+      "verbId": "think",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "Nina had ____ (think) of a name for the puppy before it arrived.",
+      "answer": "thought",
+      "options": [
+        "thought",
+        "thinked",
+        "think"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "catch-p1",
+      "verbId": "catch",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Yesterday, Ben ____ (catch) the ball with one hand.",
+      "answer": "caught",
+      "options": [
+        "caught",
+        "catched",
+        "catch"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "catch-p2",
+      "verbId": "catch",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last summer, Grandpa ____ (catch) a huge fish in the lake.",
+      "answer": "caught",
+      "options": [
+        "caught",
+        "catched",
+        "catch"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "catch-p3",
+      "verbId": "catch",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last week, I ____ (catch) a cold.",
+      "answer": "caught",
+      "options": [
+        "caught",
+        "catched",
+        "catch"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "catch-pp1",
+      "verbId": "catch",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "The cat has ____ (catch) a mouse in the shed.",
+      "answer": "caught",
+      "options": [
+        "caught",
+        "catched",
+        "catch"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "catch-pp2",
+      "verbId": "catch",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "The thief was ____ (catch) by the police.",
+      "answer": "caught",
+      "options": [
+        "caught",
+        "catched",
+        "catch"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "teach-p1",
+      "verbId": "teach",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Last year, Grandma ____ (teach) me how to knit.",
+      "answer": "taught",
+      "options": [
+        "taught",
+        "teached",
+        "teach"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "teach-p2",
+      "verbId": "teach",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Yesterday, Elif ____ (teach) her little brother a new card game.",
+      "answer": "taught",
+      "options": [
+        "taught",
+        "teached",
+        "teach"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "teach-p3",
+      "verbId": "teach",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Two weeks ago, a visitor ____ (teach) our class some sign language.",
+      "answer": "taught",
+      "options": [
+        "taught",
+        "teached",
+        "teach"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "teach-pp1",
+      "verbId": "teach",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "Who has ____ (teach) you to swim?",
+      "answer": "taught",
+      "options": [
+        "taught",
+        "teached",
+        "teach"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "teach-pp2",
+      "verbId": "teach",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "We were ____ (teach) how to tie a reef knot.",
+      "answer": "taught",
+      "options": [
+        "taught",
+        "teached",
+        "teach"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "fight-p1",
+      "verbId": "fight",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Last night, the firefighters ____ (fight) a fire in an old barn.",
+      "answer": "fought",
+      "options": [
+        "fought",
+        "fighted",
+        "fight"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "fight-p2",
+      "verbId": "fight",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Yesterday, two kittens ____ (fight) over a ball of wool.",
+      "answer": "fought",
+      "options": [
+        "fought",
+        "fighted",
+        "fight"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "fight-p3",
+      "verbId": "fight",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Long ago, knights ____ (fight) with swords and shields.",
+      "answer": "fought",
+      "options": [
+        "fought",
+        "fighted",
+        "fight"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "fight-pp1",
+      "verbId": "fight",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "Our town has ____ (fight) to keep the old cinema open.",
+      "answer": "fought",
+      "options": [
+        "fought",
+        "fighted",
+        "fight"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "fight-pp2",
+      "verbId": "fight",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "The battle was ____ (fight) near the castle hundreds of years ago.",
+      "answer": "fought",
+      "options": [
+        "fought",
+        "fighted",
+        "fight"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "seek-p1",
+      "verbId": "seek",
+      "tense": "past",
+      "level": 3,
+      "sentence": "Long ago, sailors ____ (seek) new lands across the sea.",
+      "answer": "sought",
+      "options": [
+        "sought",
+        "seeked",
+        "seek"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "seek-p2",
+      "verbId": "seek",
+      "tense": "past",
+      "level": 3,
+      "sentence": "Last week, a frightened puppy ____ (seek) shelter under a bench.",
+      "answer": "sought",
+      "options": [
+        "sought",
+        "seeked",
+        "seek"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "seek-p3",
+      "verbId": "seek",
+      "tense": "past",
+      "level": 3,
+      "sentence": "Yesterday, the children ____ (seek) help from the lifeguard.",
+      "answer": "sought",
+      "options": [
+        "sought",
+        "seeked",
+        "seek"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "seek-pp1",
+      "verbId": "seek",
+      "tense": "participle",
+      "level": 3,
+      "sentence": "The explorers had ____ (seek) the ancient temple for many years.",
+      "answer": "sought",
+      "options": [
+        "sought",
+        "seeked",
+        "seek"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "seek-pp2",
+      "verbId": "seek",
+      "tense": "participle",
+      "level": 3,
+      "sentence": "Advice was ____ (seek) from an expert.",
+      "answer": "sought",
+      "options": [
+        "sought",
+        "seeked",
+        "seek"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "sing-p1",
+      "verbId": "sing",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Yesterday, our choir ____ (sing) at the Christmas market.",
+      "answer": "sang",
+      "options": [
+        "sang",
+        "singed",
+        "sung"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "sing-p2",
+      "verbId": "sing",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last night, a blackbird ____ (sing) outside my window.",
+      "answer": "sang",
+      "options": [
+        "sang",
+        "singed",
+        "sung"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "sing-p3",
+      "verbId": "sing",
+      "tense": "past",
+      "level": 1,
+      "sentence": "At the concert last week, Zara ____ (sing) a song in Slovak.",
+      "answer": "sang",
+      "options": [
+        "sang",
+        "singed",
+        "sung"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "sing-pp1",
+      "verbId": "sing",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "Have you ever ____ (sing) on a stage?",
+      "answer": "sung",
+      "options": [
+        "sung",
+        "singed",
+        "sang"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "sing-pp2",
+      "verbId": "sing",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "The song was ____ (sing) in three languages.",
+      "answer": "sung",
+      "options": [
+        "sung",
+        "singed",
+        "sang"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "drink-p1",
+      "verbId": "drink",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Yesterday, Leo ____ (drink) two glasses of water after football.",
+      "answer": "drank",
+      "options": [
+        "drank",
+        "drinked",
+        "drunk"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "drink-p2",
+      "verbId": "drink",
+      "tense": "past",
+      "level": 1,
+      "sentence": "This morning, I ____ (drink) a cup of warm milk.",
+      "answer": "drank",
+      "options": [
+        "drank",
+        "drinked",
+        "drunk"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "drink-p3",
+      "verbId": "drink",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last night, the thirsty dog ____ (drink) all the water in its bowl.",
+      "answer": "drank",
+      "options": [
+        "drank",
+        "drinked",
+        "drunk"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "drink-pp1",
+      "verbId": "drink",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "Have you ____ (drink) enough water today?",
+      "answer": "drunk",
+      "options": [
+        "drunk",
+        "drinked",
+        "drank"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "drink-pp2",
+      "verbId": "drink",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "All the juice was ____ (drink) at the party.",
+      "answer": "drunk",
+      "options": [
+        "drunk",
+        "drinked",
+        "drank"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "swim-p1",
+      "verbId": "swim",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last summer, we ____ (swim) in the sea every day.",
+      "answer": "swam",
+      "options": [
+        "swam",
+        "swimmed",
+        "swum"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "swim-p2",
+      "verbId": "swim",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Yesterday, Amira ____ (swim) two lengths of the pool.",
+      "answer": "swam",
+      "options": [
+        "swam",
+        "swimmed",
+        "swum"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "swim-p3",
+      "verbId": "swim",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Two days ago, a duck ____ (swim) right up to our boat.",
+      "answer": "swam",
+      "options": [
+        "swam",
+        "swimmed",
+        "swum"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "swim-pp1",
+      "verbId": "swim",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "Ivo has ____ (swim) across the lake twice.",
+      "answer": "swum",
+      "options": [
+        "swum",
+        "swimmed",
+        "swam"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "swim-pp2",
+      "verbId": "swim",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "Have you ever ____ (swim) in a river?",
+      "answer": "swum",
+      "options": [
+        "swum",
+        "swimmed",
+        "swam"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "begin-p1",
+      "verbId": "begin",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Yesterday, the film ____ (begin) at six o'clock.",
+      "answer": "began",
+      "options": [
+        "began",
+        "beginned",
+        "begun"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "begin-p2",
+      "verbId": "begin",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last week, Felix ____ (begin) a new book about dragons.",
+      "answer": "began",
+      "options": [
+        "began",
+        "beginned",
+        "begun"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "begin-p3",
+      "verbId": "begin",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last spring, the swallows ____ (begin) to build a nest.",
+      "answer": "began",
+      "options": [
+        "began",
+        "beginned",
+        "begun"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "begin-pp1",
+      "verbId": "begin",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "Hurry up, the race has already ____ (begin)!",
+      "answer": "begun",
+      "options": [
+        "begun",
+        "beginned",
+        "began"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "begin-pp2",
+      "verbId": "begin",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "Our new topic has ____ (begin) with a trip to the zoo.",
+      "answer": "begun",
+      "options": [
+        "begun",
+        "beginned",
+        "began"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "ring-p1",
+      "verbId": "ring",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Yesterday, the school bell ____ (ring) early.",
+      "answer": "rang",
+      "options": [
+        "rang",
+        "ringed",
+        "rung"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "ring-p2",
+      "verbId": "ring",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Last night, the phone ____ (ring) three times.",
+      "answer": "rang",
+      "options": [
+        "rang",
+        "ringed",
+        "rung"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "ring-p3",
+      "verbId": "ring",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Two minutes ago, someone ____ (ring) the doorbell.",
+      "answer": "rang",
+      "options": [
+        "rang",
+        "ringed",
+        "rung"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "ring-pp1",
+      "verbId": "ring",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "Has the bell ____ (ring) yet?",
+      "answer": "rung",
+      "options": [
+        "rung",
+        "ringed",
+        "rang"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "ring-pp2",
+      "verbId": "ring",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "The church bells were ____ (ring) at the wedding.",
+      "answer": "rung",
+      "options": [
+        "rung",
+        "ringed",
+        "rang"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "sink-p1",
+      "verbId": "sink",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Last summer, my toy boat ____ (sink) in the pond.",
+      "answer": "sank",
+      "options": [
+        "sank",
+        "sinked",
+        "sunk"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "sink-p2",
+      "verbId": "sink",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Yesterday, the heavy stone ____ (sink) to the bottom of the tank.",
+      "answer": "sank",
+      "options": [
+        "sank",
+        "sinked",
+        "sunk"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "sink-p3",
+      "verbId": "sink",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Long ago, a great ship ____ (sink) in the icy ocean.",
+      "answer": "sank",
+      "options": [
+        "sank",
+        "sinked",
+        "sunk"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "sink-pp1",
+      "verbId": "sink",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "The sun has ____ (sink) below the hills.",
+      "answer": "sunk",
+      "options": [
+        "sunk",
+        "sinked",
+        "sank"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "sink-pp2",
+      "verbId": "sink",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "The old boat had ____ (sink) many years before.",
+      "answer": "sunk",
+      "options": [
+        "sunk",
+        "sinked",
+        "sank"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "spring-p1",
+      "verbId": "spring",
+      "tense": "past",
+      "level": 3,
+      "sentence": "Yesterday, the cat ____ (spring) onto the kitchen table.",
+      "answer": "sprang",
+      "options": [
+        "sprang",
+        "springed",
+        "sprung"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "spring-p2",
+      "verbId": "spring",
+      "tense": "past",
+      "level": 3,
+      "sentence": "Last night, a fox ____ (spring) out from behind the bins.",
+      "answer": "sprang",
+      "options": [
+        "sprang",
+        "springed",
+        "sprung"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "spring-p3",
+      "verbId": "spring",
+      "tense": "past",
+      "level": 3,
+      "sentence": "Two days ago, the goalkeeper ____ (spring) into the air to save the ball.",
+      "answer": "sprang",
+      "options": [
+        "sprang",
+        "springed",
+        "sprung"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "spring-pp1",
+      "verbId": "spring",
+      "tense": "participle",
+      "level": 3,
+      "sentence": "Hundreds of flowers have ____ (spring) up in the meadow.",
+      "answer": "sprung",
+      "options": [
+        "sprung",
+        "springed",
+        "sprang"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "spring-pp2",
+      "verbId": "spring",
+      "tense": "participle",
+      "level": 3,
+      "sentence": "A new café has ____ (spring) up near the castle.",
+      "answer": "sprung",
+      "options": [
+        "sprung",
+        "springed",
+        "sprang"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "grow-p1",
+      "verbId": "grow",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last summer, the sunflowers ____ (grow) taller than Dad.",
+      "answer": "grew",
+      "options": [
+        "grew",
+        "growed",
+        "grown"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "grow-p2",
+      "verbId": "grow",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last year, Elif ____ (grow) five centimetres.",
+      "answer": "grew",
+      "options": [
+        "grew",
+        "growed",
+        "grown"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "grow-p3",
+      "verbId": "grow",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Long ago, a forest ____ (grow) where our school is now.",
+      "answer": "grew",
+      "options": [
+        "grew",
+        "growed",
+        "grown"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "grow-pp1",
+      "verbId": "grow",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "My little brother has ____ (grow) out of his shoes.",
+      "answer": "grown",
+      "options": [
+        "grown",
+        "growed",
+        "grew"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "grow-pp2",
+      "verbId": "grow",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "These tomatoes were ____ (grow) in our school garden.",
+      "answer": "grown",
+      "options": [
+        "grown",
+        "growed",
+        "grew"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "know-p1",
+      "verbId": "know",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last week, only Sami ____ (know) the answer to the riddle.",
+      "answer": "knew",
+      "options": [
+        "knew",
+        "knowed",
+        "known"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "know-p2",
+      "verbId": "know",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Long ago, people ____ (know) how to make fire with sticks.",
+      "answer": "knew",
+      "options": [
+        "knew",
+        "knowed",
+        "known"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "know-p3",
+      "verbId": "know",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Yesterday, I ____ (know) all my spellings!",
+      "answer": "knew",
+      "options": [
+        "knew",
+        "knowed",
+        "known"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "know-pp1",
+      "verbId": "know",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "Lucia has ____ (know) Ema since they were babies.",
+      "answer": "known",
+      "options": [
+        "known",
+        "knowed",
+        "knew"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "know-pp2",
+      "verbId": "know",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "The castle was ____ (know) for its beautiful gardens.",
+      "answer": "known",
+      "options": [
+        "known",
+        "knowed",
+        "knew"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "throw-p1",
+      "verbId": "throw",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Yesterday, Max ____ (throw) the ball to his dog.",
+      "answer": "threw",
+      "options": [
+        "threw",
+        "throwed",
+        "thrown"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "throw-p2",
+      "verbId": "throw",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last week, our class ____ (throw) a surprise party for the teacher.",
+      "answer": "threw",
+      "options": [
+        "threw",
+        "throwed",
+        "thrown"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "throw-p3",
+      "verbId": "throw",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Two days ago, Noor ____ (throw) a stone across the pond.",
+      "answer": "threw",
+      "options": [
+        "threw",
+        "throwed",
+        "thrown"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "throw-pp1",
+      "verbId": "throw",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "Someone has ____ (throw) rubbish on the playground.",
+      "answer": "thrown",
+      "options": [
+        "thrown",
+        "throwed",
+        "threw"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "throw-pp2",
+      "verbId": "throw",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "The old newspapers were ____ (throw) into the recycling bin.",
+      "answer": "thrown",
+      "options": [
+        "thrown",
+        "throwed",
+        "threw"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "fly-p1",
+      "verbId": "fly",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last summer, we ____ (fly) to Spain for our holiday.",
+      "answer": "flew",
+      "options": [
+        "flew",
+        "flied",
+        "flown"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "fly-p2",
+      "verbId": "fly",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Yesterday, a bee ____ (fly) into our classroom.",
+      "answer": "flew",
+      "options": [
+        "flew",
+        "flied",
+        "flown"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "fly-p3",
+      "verbId": "fly",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Two days ago, Rafael ____ (fly) his kite on the hill.",
+      "answer": "flew",
+      "options": [
+        "flew",
+        "flied",
+        "flown"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "fly-pp1",
+      "verbId": "fly",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "Have you ever ____ (fly) in a plane?",
+      "answer": "flown",
+      "options": [
+        "flown",
+        "flied",
+        "flew"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "fly-pp2",
+      "verbId": "fly",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "The geese have ____ (fly) south for the winter.",
+      "answer": "flown",
+      "options": [
+        "flown",
+        "flied",
+        "flew"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "blow-p1",
+      "verbId": "blow",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Last night, the wind ____ (blow) the leaves all over the garden.",
+      "answer": "blew",
+      "options": [
+        "blew",
+        "blowed",
+        "blown"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "blow-p2",
+      "verbId": "blow",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Yesterday, Tara ____ (blow) out ten candles on her cake.",
+      "answer": "blew",
+      "options": [
+        "blew",
+        "blowed",
+        "blown"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "blow-p3",
+      "verbId": "blow",
+      "tense": "past",
+      "level": 2,
+      "sentence": "At the end of the match last Sunday, the referee ____ (blow) the whistle.",
+      "answer": "blew",
+      "options": [
+        "blew",
+        "blowed",
+        "blown"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "blow-pp1",
+      "verbId": "blow",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "The storm has ____ (blow) the roof off the shed.",
+      "answer": "blown",
+      "options": [
+        "blown",
+        "blowed",
+        "blew"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "blow-pp2",
+      "verbId": "blow",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "The balloons were ____ (blow) up by the teachers.",
+      "answer": "blown",
+      "options": [
+        "blown",
+        "blowed",
+        "blew"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "draw-p1",
+      "verbId": "draw",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Yesterday, Hana ____ (draw) a map of her street.",
+      "answer": "drew",
+      "options": [
+        "drew",
+        "drawed",
+        "drawn"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "draw-p2",
+      "verbId": "draw",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Last week, we ____ (draw) pictures of the castle.",
+      "answer": "drew",
+      "options": [
+        "drew",
+        "drawed",
+        "drawn"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "draw-p3",
+      "verbId": "draw",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Long ago, people ____ (draw) animals on the walls of caves.",
+      "answer": "drew",
+      "options": [
+        "drew",
+        "drawed",
+        "drawn"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "draw-pp1",
+      "verbId": "draw",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "Jonas has ____ (draw) a dragon on the cover of his book.",
+      "answer": "drawn",
+      "options": [
+        "drawn",
+        "drawed",
+        "drew"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "draw-pp2",
+      "verbId": "draw",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "The curtains were ____ (draw) to keep out the light.",
+      "answer": "drawn",
+      "options": [
+        "drawn",
+        "drawed",
+        "drew"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "take-p1",
+      "verbId": "take",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Yesterday, Mia ____ (take) the bus to school.",
+      "answer": "took",
+      "options": [
+        "took",
+        "taked",
+        "taken"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "take-p2",
+      "verbId": "take",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last weekend, Dad ____ (take) us to the zoo.",
+      "answer": "took",
+      "options": [
+        "took",
+        "taked",
+        "taken"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "take-p3",
+      "verbId": "take",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Two days ago, Kofi ____ (take) a photo of a red squirrel.",
+      "answer": "took",
+      "options": [
+        "took",
+        "taked",
+        "taken"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "take-pp1",
+      "verbId": "take",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "Who has ____ (take) my pencil?",
+      "answer": "taken",
+      "options": [
+        "taken",
+        "taked",
+        "took"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "take-pp2",
+      "verbId": "take",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "The children were ____ (take) to the museum by train.",
+      "answer": "taken",
+      "options": [
+        "taken",
+        "taked",
+        "took"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "give-p1",
+      "verbId": "give",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Yesterday, Grandma ____ (give) me a jar of honey.",
+      "answer": "gave",
+      "options": [
+        "gave",
+        "gived",
+        "given"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "give-p2",
+      "verbId": "give",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last week, the teacher ____ (give) us a new reading book.",
+      "answer": "gave",
+      "options": [
+        "gave",
+        "gived",
+        "given"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "give-p3",
+      "verbId": "give",
+      "tense": "past",
+      "level": 1,
+      "sentence": "On my birthday last year, my aunt ____ (give) me a puzzle.",
+      "answer": "gave",
+      "options": [
+        "gave",
+        "gived",
+        "given"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "give-pp1",
+      "verbId": "give",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "Have you ____ (give) the cat its dinner?",
+      "answer": "given",
+      "options": [
+        "given",
+        "gived",
+        "gave"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "give-pp2",
+      "verbId": "give",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "Every child was ____ (give) a sticker.",
+      "answer": "given",
+      "options": [
+        "given",
+        "gived",
+        "gave"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "eat-p1",
+      "verbId": "eat",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last night, we ____ (eat) pancakes for dinner.",
+      "answer": "ate",
+      "options": [
+        "ate",
+        "eated",
+        "eaten"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "eat-p2",
+      "verbId": "eat",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Yesterday, the goat ____ (eat) the flowers in the garden.",
+      "answer": "ate",
+      "options": [
+        "ate",
+        "eated",
+        "eaten"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "eat-p3",
+      "verbId": "eat",
+      "tense": "past",
+      "level": 1,
+      "sentence": "This morning, Oskar ____ (eat) a big bowl of porridge.",
+      "answer": "ate",
+      "options": [
+        "ate",
+        "eated",
+        "eaten"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "eat-pp1",
+      "verbId": "eat",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "Have you ____ (eat) your lunch yet?",
+      "answer": "eaten",
+      "options": [
+        "eaten",
+        "eated",
+        "ate"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "eat-pp2",
+      "verbId": "eat",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "All the biscuits were ____ (eat) before the end of the party.",
+      "answer": "eaten",
+      "options": [
+        "eaten",
+        "eated",
+        "ate"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "fall-p1",
+      "verbId": "fall",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Yesterday, a big apple ____ (fall) on my head.",
+      "answer": "fell",
+      "options": [
+        "fell",
+        "falled",
+        "fallen"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "fall-p2",
+      "verbId": "fall",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last night, the first snow ____ (fall) on Bratislava.",
+      "answer": "fell",
+      "options": [
+        "fell",
+        "falled",
+        "fallen"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "fall-p3",
+      "verbId": "fall",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Two days ago, Ben ____ (fall) off the climbing frame.",
+      "answer": "fell",
+      "options": [
+        "fell",
+        "falled",
+        "fallen"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "fall-pp1",
+      "verbId": "fall",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "Lots of leaves have ____ (fall) from the trees.",
+      "answer": "fallen",
+      "options": [
+        "fallen",
+        "falled",
+        "fell"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "fall-pp2",
+      "verbId": "fall",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "The baby bird had ____ (fall) out of its nest.",
+      "answer": "fallen",
+      "options": [
+        "fallen",
+        "falled",
+        "fell"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "write-p1",
+      "verbId": "write",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Yesterday, Priya ____ (write) a letter to her pen pal.",
+      "answer": "wrote",
+      "options": [
+        "wrote",
+        "writed",
+        "written"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "write-p2",
+      "verbId": "write",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last week, our class ____ (write) poems about winter.",
+      "answer": "wrote",
+      "options": [
+        "wrote",
+        "writed",
+        "written"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "write-p3",
+      "verbId": "write",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Long ago, people ____ (write) with feather pens.",
+      "answer": "wrote",
+      "options": [
+        "wrote",
+        "writed",
+        "written"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "write-pp1",
+      "verbId": "write",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "Have you ____ (write) the date at the top?",
+      "answer": "written",
+      "options": [
+        "written",
+        "writed",
+        "wrote"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "write-pp2",
+      "verbId": "write",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "This story was ____ (write) by a ten-year-old girl.",
+      "answer": "written",
+      "options": [
+        "written",
+        "writed",
+        "wrote"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "ride-p1",
+      "verbId": "ride",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Last Sunday, we ____ (ride) our bikes along the river.",
+      "answer": "rode",
+      "options": [
+        "rode",
+        "rided",
+        "ridden"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "ride-p2",
+      "verbId": "ride",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Yesterday, Ella ____ (ride) a horse for the first time.",
+      "answer": "rode",
+      "options": [
+        "rode",
+        "rided",
+        "ridden"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "ride-p3",
+      "verbId": "ride",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Last summer, Viktor ____ (ride) on a camel.",
+      "answer": "rode",
+      "options": [
+        "rode",
+        "rided",
+        "ridden"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "ride-pp1",
+      "verbId": "ride",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "Have you ever ____ (ride) on a tram?",
+      "answer": "ridden",
+      "options": [
+        "ridden",
+        "rided",
+        "rode"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "ride-pp2",
+      "verbId": "ride",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "Marek has ____ (ride) his scooter to school every day this week.",
+      "answer": "ridden",
+      "options": [
+        "ridden",
+        "rided",
+        "rode"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "drive-p1",
+      "verbId": "drive",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Last weekend, Mum ____ (drive) us to the mountains.",
+      "answer": "drove",
+      "options": [
+        "drove",
+        "drived",
+        "driven"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "drive-p2",
+      "verbId": "drive",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Yesterday, the bus driver ____ (drive) very slowly in the snow.",
+      "answer": "drove",
+      "options": [
+        "drove",
+        "drived",
+        "driven"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "drive-p3",
+      "verbId": "drive",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Two days ago, a tractor ____ (drive) past our school.",
+      "answer": "drove",
+      "options": [
+        "drove",
+        "drived",
+        "driven"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "drive-pp1",
+      "verbId": "drive",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "Grandpa has ____ (drive) the same red car for twenty years.",
+      "answer": "driven",
+      "options": [
+        "driven",
+        "drived",
+        "drove"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "drive-pp2",
+      "verbId": "drive",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "We were ____ (drive) home after the match.",
+      "answer": "driven",
+      "options": [
+        "driven",
+        "drived",
+        "drove"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "break-p1",
+      "verbId": "break",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Yesterday, I ____ (break) my favourite mug.",
+      "answer": "broke",
+      "options": [
+        "broke",
+        "breaked",
+        "broken"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "break-p2",
+      "verbId": "break",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Last week, a strong wind ____ (break) a branch off the tree.",
+      "answer": "broke",
+      "options": [
+        "broke",
+        "breaked",
+        "broken"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "break-p3",
+      "verbId": "break",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Two days ago, Felix ____ (break) the school record for the long jump.",
+      "answer": "broke",
+      "options": [
+        "broke",
+        "breaked",
+        "broken"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "break-pp1",
+      "verbId": "break",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "Oh no, someone has ____ (break) the window!",
+      "answer": "broken",
+      "options": [
+        "broken",
+        "breaked",
+        "broke"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "break-pp2",
+      "verbId": "break",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "The vase was ____ (break) into tiny pieces.",
+      "answer": "broken",
+      "options": [
+        "broken",
+        "breaked",
+        "broke"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "speak-p1",
+      "verbId": "speak",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Yesterday, a famous author ____ (speak) to our class.",
+      "answer": "spoke",
+      "options": [
+        "spoke",
+        "speaked",
+        "spoken"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "speak-p2",
+      "verbId": "speak",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Last week, Aiko ____ (speak) English, Slovak and Japanese at the party.",
+      "answer": "spoke",
+      "options": [
+        "spoke",
+        "speaked",
+        "spoken"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "speak-p3",
+      "verbId": "speak",
+      "tense": "past",
+      "level": 2,
+      "sentence": "This morning, the head teacher ____ (speak) to the whole school.",
+      "answer": "spoke",
+      "options": [
+        "spoke",
+        "speaked",
+        "spoken"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "speak-pp1",
+      "verbId": "speak",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "Have you ____ (speak) to your teacher about it?",
+      "answer": "spoken",
+      "options": [
+        "spoken",
+        "speaked",
+        "spoke"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "speak-pp2",
+      "verbId": "speak",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "Three languages were ____ (speak) at the party.",
+      "answer": "spoken",
+      "options": [
+        "spoken",
+        "speaked",
+        "spoke"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "choose-p1",
+      "verbId": "choose",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Yesterday, Nina ____ (choose) a book about volcanoes.",
+      "answer": "chose",
+      "options": [
+        "chose",
+        "choosed",
+        "chosen"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "choose-p2",
+      "verbId": "choose",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Last week, our class ____ (choose) a name for the hamster.",
+      "answer": "chose",
+      "options": [
+        "chose",
+        "choosed",
+        "chosen"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "choose-p3",
+      "verbId": "choose",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Two days ago, the coach ____ (choose) Leo as goalkeeper.",
+      "answer": "chose",
+      "options": [
+        "chose",
+        "choosed",
+        "chosen"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "choose-pp1",
+      "verbId": "choose",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "Have you ____ (choose) a partner yet?",
+      "answer": "chosen",
+      "options": [
+        "chosen",
+        "choosed",
+        "chose"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "choose-pp2",
+      "verbId": "choose",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "Zara was ____ (choose) to read her poem in assembly.",
+      "answer": "chosen",
+      "options": [
+        "chosen",
+        "choosed",
+        "chose"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "forget-p1",
+      "verbId": "forget",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Yesterday, I ____ (forget) my lunch box at home.",
+      "answer": "forgot",
+      "options": [
+        "forgot",
+        "forgetted",
+        "forgotten"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "forget-p2",
+      "verbId": "forget",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Last week, Max ____ (forget) his friend's birthday.",
+      "answer": "forgot",
+      "options": [
+        "forgot",
+        "forgetted",
+        "forgotten"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "forget-p3",
+      "verbId": "forget",
+      "tense": "past",
+      "level": 2,
+      "sentence": "This morning, Dad ____ (forget) to lock the door.",
+      "answer": "forgot",
+      "options": [
+        "forgot",
+        "forgetted",
+        "forgotten"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "forget-pp1",
+      "verbId": "forget",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "Oh no, I have ____ (forget) my homework!",
+      "answer": "forgotten",
+      "options": [
+        "forgotten",
+        "forgetted",
+        "forgot"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "forget-pp2",
+      "verbId": "forget",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "The old song was ____ (forget) for many years.",
+      "answer": "forgotten",
+      "options": [
+        "forgotten",
+        "forgetted",
+        "forgot"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "shake-p1",
+      "verbId": "shake",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Yesterday, Rafael ____ (shake) the snow off his coat.",
+      "answer": "shook",
+      "options": [
+        "shook",
+        "shaked",
+        "shaken"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "shake-p2",
+      "verbId": "shake",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Last night, the thunder ____ (shake) the windows.",
+      "answer": "shook",
+      "options": [
+        "shook",
+        "shaked",
+        "shaken"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "shake-p3",
+      "verbId": "shake",
+      "tense": "past",
+      "level": 2,
+      "sentence": "At the end of the game last week, the players ____ (shake) hands.",
+      "answer": "shook",
+      "options": [
+        "shook",
+        "shaked",
+        "shaken"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "shake-pp1",
+      "verbId": "shake",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "Have you ____ (shake) the bottle?",
+      "answer": "shaken",
+      "options": [
+        "shaken",
+        "shaked",
+        "shook"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "shake-pp2",
+      "verbId": "shake",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "We were all ____ (shake) by the loud bang.",
+      "answer": "shaken",
+      "options": [
+        "shaken",
+        "shaked",
+        "shook"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "steal-p1",
+      "verbId": "steal",
+      "tense": "past",
+      "level": 3,
+      "sentence": "Yesterday, a magpie ____ (steal) a shiny spoon from the picnic table.",
+      "answer": "stole",
+      "options": [
+        "stole",
+        "stealed",
+        "stolen"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "steal-p2",
+      "verbId": "steal",
+      "tense": "past",
+      "level": 3,
+      "sentence": "Last week, a cheeky monkey ____ (steal) my sandwich at the zoo.",
+      "answer": "stole",
+      "options": [
+        "stole",
+        "stealed",
+        "stolen"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "steal-p3",
+      "verbId": "steal",
+      "tense": "past",
+      "level": 3,
+      "sentence": "Long ago, a clever fox ____ (steal) a piece of cheese from a crow.",
+      "answer": "stole",
+      "options": [
+        "stole",
+        "stealed",
+        "stolen"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "steal-pp1",
+      "verbId": "steal",
+      "tense": "participle",
+      "level": 3,
+      "sentence": "Someone has ____ (steal) the last biscuit!",
+      "answer": "stolen",
+      "options": [
+        "stolen",
+        "stealed",
+        "stole"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "steal-pp2",
+      "verbId": "steal",
+      "tense": "participle",
+      "level": 3,
+      "sentence": "The painting was ____ (steal) from the museum.",
+      "answer": "stolen",
+      "options": [
+        "stolen",
+        "stealed",
+        "stole"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "freeze-p1",
+      "verbId": "freeze",
+      "tense": "past",
+      "level": 3,
+      "sentence": "Last winter, the lake ____ (freeze) solid.",
+      "answer": "froze",
+      "options": [
+        "froze",
+        "freezed",
+        "frozen"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "freeze-p2",
+      "verbId": "freeze",
+      "tense": "past",
+      "level": 3,
+      "sentence": "Last night, the water in the bird bath ____ (freeze).",
+      "answer": "froze",
+      "options": [
+        "froze",
+        "freezed",
+        "frozen"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "freeze-p3",
+      "verbId": "freeze",
+      "tense": "past",
+      "level": 3,
+      "sentence": "Yesterday, the deer ____ (freeze) in the light of the car.",
+      "answer": "froze",
+      "options": [
+        "froze",
+        "freezed",
+        "frozen"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "freeze-pp1",
+      "verbId": "freeze",
+      "tense": "participle",
+      "level": 3,
+      "sentence": "The puddles have ____ (freeze) overnight.",
+      "answer": "frozen",
+      "options": [
+        "frozen",
+        "freezed",
+        "froze"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "freeze-pp2",
+      "verbId": "freeze",
+      "tense": "participle",
+      "level": 3,
+      "sentence": "The peas were ____ (freeze) to keep them fresh.",
+      "answer": "frozen",
+      "options": [
+        "frozen",
+        "freezed",
+        "froze"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "wake-p1",
+      "verbId": "wake",
+      "tense": "past",
+      "level": 3,
+      "sentence": "This morning, I ____ (wake) up before my alarm.",
+      "answer": "woke",
+      "options": [
+        "woke",
+        "waked",
+        "woken"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "wake-p2",
+      "verbId": "wake",
+      "tense": "past",
+      "level": 3,
+      "sentence": "Last night, a thunderstorm ____ (wake) the baby.",
+      "answer": "woke",
+      "options": [
+        "woke",
+        "waked",
+        "woken"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "wake-p3",
+      "verbId": "wake",
+      "tense": "past",
+      "level": 3,
+      "sentence": "Yesterday, the rooster ____ (wake) everyone at five o'clock.",
+      "answer": "woke",
+      "options": [
+        "woke",
+        "waked",
+        "woken"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "wake-pp1",
+      "verbId": "wake",
+      "tense": "participle",
+      "level": 3,
+      "sentence": "The bears have ____ (wake) up after their long sleep.",
+      "answer": "woken",
+      "options": [
+        "woken",
+        "waked",
+        "woke"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "wake-pp2",
+      "verbId": "wake",
+      "tense": "participle",
+      "level": 3,
+      "sentence": "We were ____ (wake) by the birds singing.",
+      "answer": "woken",
+      "options": [
+        "woken",
+        "waked",
+        "woke"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "rise-p1",
+      "verbId": "rise",
+      "tense": "past",
+      "level": 3,
+      "sentence": "Yesterday, the sun ____ (rise) at seven o'clock.",
+      "answer": "rose",
+      "options": [
+        "rose",
+        "rised",
+        "risen"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "rise-p2",
+      "verbId": "rise",
+      "tense": "past",
+      "level": 3,
+      "sentence": "Last week, the river ____ (rise) after days of rain.",
+      "answer": "rose",
+      "options": [
+        "rose",
+        "rised",
+        "risen"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "rise-p3",
+      "verbId": "rise",
+      "tense": "past",
+      "level": 3,
+      "sentence": "This morning, the bread dough ____ (rise) in the warm kitchen.",
+      "answer": "rose",
+      "options": [
+        "rose",
+        "rised",
+        "risen"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "rise-pp1",
+      "verbId": "rise",
+      "tense": "participle",
+      "level": 3,
+      "sentence": "The price of apples has ____ (rise) again.",
+      "answer": "risen",
+      "options": [
+        "risen",
+        "rised",
+        "rose"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "rise-pp2",
+      "verbId": "rise",
+      "tense": "participle",
+      "level": 3,
+      "sentence": "The moon had ____ (rise) above the trees.",
+      "answer": "risen",
+      "options": [
+        "risen",
+        "rised",
+        "rose"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "hide-p1",
+      "verbId": "hide",
+      "tense": "past",
+      "level": 3,
+      "sentence": "Yesterday, our cat ____ (hide) under the bed all day.",
+      "answer": "hid",
+      "options": [
+        "hid",
+        "hided",
+        "hidden"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "hide-p2",
+      "verbId": "hide",
+      "tense": "past",
+      "level": 3,
+      "sentence": "Last week, Sami ____ (hide) a note in his sister's shoe.",
+      "answer": "hid",
+      "options": [
+        "hid",
+        "hided",
+        "hidden"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "hide-p3",
+      "verbId": "hide",
+      "tense": "past",
+      "level": 3,
+      "sentence": "Two days ago, a squirrel ____ (hide) some nuts in our garden.",
+      "answer": "hid",
+      "options": [
+        "hid",
+        "hided",
+        "hidden"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "hide-pp1",
+      "verbId": "hide",
+      "tense": "participle",
+      "level": 3,
+      "sentence": "Where have you ____ (hide) the presents?",
+      "answer": "hidden",
+      "options": [
+        "hidden",
+        "hided",
+        "hid"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "hide-pp2",
+      "verbId": "hide",
+      "tense": "participle",
+      "level": 3,
+      "sentence": "The treasure was ____ (hide) under an old tree.",
+      "answer": "hidden",
+      "options": [
+        "hidden",
+        "hided",
+        "hid"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bite-p1",
+      "verbId": "bite",
+      "tense": "past",
+      "level": 3,
+      "sentence": "Last night, a mosquito ____ (bite) my arm.",
+      "answer": "bit",
+      "options": [
+        "bit",
+        "bited",
+        "bitten"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bite-p2",
+      "verbId": "bite",
+      "tense": "past",
+      "level": 3,
+      "sentence": "Yesterday, Oskar ____ (bite) into a very sour lemon.",
+      "answer": "bit",
+      "options": [
+        "bit",
+        "bited",
+        "bitten"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bite-p3",
+      "verbId": "bite",
+      "tense": "past",
+      "level": 3,
+      "sentence": "Last week, the puppy ____ (bite) a hole in my sock.",
+      "answer": "bit",
+      "options": [
+        "bit",
+        "bited",
+        "bitten"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bite-pp1",
+      "verbId": "bite",
+      "tense": "participle",
+      "level": 3,
+      "sentence": "Something has ____ (bite) a hole in this leaf.",
+      "answer": "bitten",
+      "options": [
+        "bitten",
+        "bited",
+        "bit"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bite-pp2",
+      "verbId": "bite",
+      "tense": "participle",
+      "level": 3,
+      "sentence": "The apple was ____ (bite) by a hungry horse.",
+      "answer": "bitten",
+      "options": [
+        "bitten",
+        "bited",
+        "bit"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "wear-p1",
+      "verbId": "wear",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Yesterday, Priya ____ (wear) her new red coat.",
+      "answer": "wore",
+      "options": [
+        "wore",
+        "weared",
+        "worn"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "wear-p2",
+      "verbId": "wear",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Last week, we all ____ (wear) costumes for book day.",
+      "answer": "wore",
+      "options": [
+        "wore",
+        "weared",
+        "worn"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "wear-p3",
+      "verbId": "wear",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Long ago, people ____ (wear) wooden shoes.",
+      "answer": "wore",
+      "options": [
+        "wore",
+        "weared",
+        "worn"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "wear-pp1",
+      "verbId": "wear",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "Have you ever ____ (wear) a crown?",
+      "answer": "worn",
+      "options": [
+        "worn",
+        "weared",
+        "wore"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "wear-pp2",
+      "verbId": "wear",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "This old jumper was ____ (wear) by all three brothers.",
+      "answer": "worn",
+      "options": [
+        "worn",
+        "weared",
+        "wore"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tear-p1",
+      "verbId": "tear",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Yesterday, Leo ____ (tear) his trousers on a fence.",
+      "answer": "tore",
+      "options": [
+        "tore",
+        "teared",
+        "torn"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tear-p2",
+      "verbId": "tear",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Last week, the puppy ____ (tear) up my old comic.",
+      "answer": "tore",
+      "options": [
+        "tore",
+        "teared",
+        "torn"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tear-p3",
+      "verbId": "tear",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Two days ago, I ____ (tear) a page out of my notebook.",
+      "answer": "tore",
+      "options": [
+        "tore",
+        "teared",
+        "torn"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tear-pp1",
+      "verbId": "tear",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "The map has ____ (tear) along the fold.",
+      "answer": "torn",
+      "options": [
+        "torn",
+        "teared",
+        "tore"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tear-pp2",
+      "verbId": "tear",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "The old poster was ____ (tear) by the wind.",
+      "answer": "torn",
+      "options": [
+        "torn",
+        "teared",
+        "tore"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "sleep-p1",
+      "verbId": "sleep",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last night, I ____ (sleep) for ten hours.",
+      "answer": "slept",
+      "options": [
+        "slept",
+        "sleeped",
+        "sleep"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "sleep-p2",
+      "verbId": "sleep",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last summer, we ____ (sleep) in a tent in the forest.",
+      "answer": "slept",
+      "options": [
+        "slept",
+        "sleeped",
+        "sleep"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "sleep-p3",
+      "verbId": "sleep",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Yesterday afternoon, the baby ____ (sleep) for two hours.",
+      "answer": "slept",
+      "options": [
+        "slept",
+        "sleeped",
+        "sleep"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "sleep-pp1",
+      "verbId": "sleep",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "Have you ____ (sleep) well?",
+      "answer": "slept",
+      "options": [
+        "slept",
+        "sleeped",
+        "sleep"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "sleep-pp2",
+      "verbId": "sleep",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "The hedgehog has ____ (sleep) all winter.",
+      "answer": "slept",
+      "options": [
+        "slept",
+        "sleeped",
+        "sleep"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "keep-p1",
+      "verbId": "keep",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last year, Ema ____ (keep) a diary every day.",
+      "answer": "kept",
+      "options": [
+        "kept",
+        "keeped",
+        "keep"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "keep-p2",
+      "verbId": "keep",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Yesterday, we ____ (keep) the windows open all day.",
+      "answer": "kept",
+      "options": [
+        "kept",
+        "keeped",
+        "keep"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "keep-p3",
+      "verbId": "keep",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Long ago, people ____ (keep) food cold in ice houses.",
+      "answer": "kept",
+      "options": [
+        "kept",
+        "keeped",
+        "keep"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "keep-pp1",
+      "verbId": "keep",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "Have you ____ (keep) your promise?",
+      "answer": "kept",
+      "options": [
+        "kept",
+        "keeped",
+        "keep"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "keep-pp2",
+      "verbId": "keep",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "The baby lambs were ____ (keep) warm in the barn.",
+      "answer": "kept",
+      "options": [
+        "kept",
+        "keeped",
+        "keep"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "feel-p1",
+      "verbId": "feel",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Yesterday, Ben ____ (feel) sick after the long car ride.",
+      "answer": "felt",
+      "options": [
+        "felt",
+        "feeled",
+        "feel"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "feel-p2",
+      "verbId": "feel",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last night, I ____ (feel) a little scared during the storm.",
+      "answer": "felt",
+      "options": [
+        "felt",
+        "feeled",
+        "feel"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "feel-p3",
+      "verbId": "feel",
+      "tense": "past",
+      "level": 1,
+      "sentence": "This morning, Amira ____ (feel) much better.",
+      "answer": "felt",
+      "options": [
+        "felt",
+        "feeled",
+        "feel"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "feel-pp1",
+      "verbId": "feel",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "I have never ____ (feel) so cold in my life!",
+      "answer": "felt",
+      "options": [
+        "felt",
+        "feeled",
+        "feel"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "feel-pp2",
+      "verbId": "feel",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "The earthquake was ____ (feel) in three countries.",
+      "answer": "felt",
+      "options": [
+        "felt",
+        "feeled",
+        "feel"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "leave-p1",
+      "verbId": "leave",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Yesterday, the train ____ (leave) at eight o'clock.",
+      "answer": "left",
+      "options": [
+        "left",
+        "leaved",
+        "leave"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "leave-p2",
+      "verbId": "leave",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last week, Felix ____ (leave) his umbrella on the bus.",
+      "answer": "left",
+      "options": [
+        "left",
+        "leaved",
+        "leave"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "leave-p3",
+      "verbId": "leave",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Two days ago, the swallows ____ (leave) for Africa.",
+      "answer": "left",
+      "options": [
+        "left",
+        "leaved",
+        "leave"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "leave-pp1",
+      "verbId": "leave",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "Has everyone ____ (leave) the classroom?",
+      "answer": "left",
+      "options": [
+        "left",
+        "leaved",
+        "leave"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "leave-pp2",
+      "verbId": "leave",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "A parcel was ____ (leave) outside our front door.",
+      "answer": "left",
+      "options": [
+        "left",
+        "leaved",
+        "leave"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "meet-p1",
+      "verbId": "meet",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last week, we ____ (meet) a real astronaut.",
+      "answer": "met",
+      "options": [
+        "met",
+        "meeted",
+        "meet"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "meet-p2",
+      "verbId": "meet",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Yesterday, Lucia ____ (meet) her new baby cousin.",
+      "answer": "met",
+      "options": [
+        "met",
+        "meeted",
+        "meet"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "meet-p3",
+      "verbId": "meet",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last Saturday, the two teams ____ (meet) in the final.",
+      "answer": "met",
+      "options": [
+        "met",
+        "meeted",
+        "meet"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "meet-pp1",
+      "verbId": "meet",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "Have you ____ (meet) our new teacher?",
+      "answer": "met",
+      "options": [
+        "met",
+        "meeted",
+        "meet"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "meet-pp2",
+      "verbId": "meet",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "We were ____ (meet) at the station by Grandpa.",
+      "answer": "met",
+      "options": [
+        "met",
+        "meeted",
+        "meet"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "lead-p1",
+      "verbId": "lead",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Yesterday, Kofi ____ (lead) the class to the hall.",
+      "answer": "led",
+      "options": [
+        "led",
+        "leaded",
+        "lead"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "lead-p2",
+      "verbId": "lead",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Last week, a guide ____ (lead) us through the old castle.",
+      "answer": "led",
+      "options": [
+        "led",
+        "leaded",
+        "lead"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "lead-p3",
+      "verbId": "lead",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Two days ago, a duck ____ (lead) her ducklings across the road.",
+      "answer": "led",
+      "options": [
+        "led",
+        "leaded",
+        "lead"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "lead-pp1",
+      "verbId": "lead",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "Zara has ____ (lead) the team to three wins.",
+      "answer": "led",
+      "options": [
+        "led",
+        "leaded",
+        "lead"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "lead-pp2",
+      "verbId": "lead",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "The horses were ____ (lead) back to the stable.",
+      "answer": "led",
+      "options": [
+        "led",
+        "leaded",
+        "lead"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "feed-p1",
+      "verbId": "feed",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Yesterday, Tara ____ (feed) the ducks in the park.",
+      "answer": "fed",
+      "options": [
+        "fed",
+        "feeded",
+        "feed"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "feed-p2",
+      "verbId": "feed",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Last night, Dad ____ (feed) the baby with a tiny spoon.",
+      "answer": "fed",
+      "options": [
+        "fed",
+        "feeded",
+        "feed"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "feed-p3",
+      "verbId": "feed",
+      "tense": "past",
+      "level": 2,
+      "sentence": "This morning, I ____ (feed) my goldfish.",
+      "answer": "fed",
+      "options": [
+        "fed",
+        "feeded",
+        "feed"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "feed-pp1",
+      "verbId": "feed",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "Have you ____ (feed) the cat?",
+      "answer": "fed",
+      "options": [
+        "fed",
+        "feeded",
+        "feed"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "feed-pp2",
+      "verbId": "feed",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "The animals at the zoo were ____ (feed) at noon.",
+      "answer": "fed",
+      "options": [
+        "fed",
+        "feeded",
+        "feed"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "sweep-p1",
+      "verbId": "sweep",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Yesterday, Grandma ____ (sweep) the leaves off the path.",
+      "answer": "swept",
+      "options": [
+        "swept",
+        "sweeped",
+        "sweep"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "sweep-p2",
+      "verbId": "sweep",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Last week, Marek ____ (sweep) the classroom floor after art.",
+      "answer": "swept",
+      "options": [
+        "swept",
+        "sweeped",
+        "sweep"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "sweep-p3",
+      "verbId": "sweep",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Last night, a strong wind ____ (sweep) through the valley.",
+      "answer": "swept",
+      "options": [
+        "swept",
+        "sweeped",
+        "sweep"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "sweep-pp1",
+      "verbId": "sweep",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "Have you ____ (sweep) up the sand?",
+      "answer": "swept",
+      "options": [
+        "swept",
+        "sweeped",
+        "sweep"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "sweep-pp2",
+      "verbId": "sweep",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "The snow was ____ (sweep) off the steps.",
+      "answer": "swept",
+      "options": [
+        "swept",
+        "sweeped",
+        "sweep"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "creep-p1",
+      "verbId": "creep",
+      "tense": "past",
+      "level": 3,
+      "sentence": "Last night, a fox ____ (creep) into our garden.",
+      "answer": "crept",
+      "options": [
+        "crept",
+        "creeped",
+        "creep"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "creep-p2",
+      "verbId": "creep",
+      "tense": "past",
+      "level": 3,
+      "sentence": "Yesterday, Noor ____ (creep) downstairs to find a snack.",
+      "answer": "crept",
+      "options": [
+        "crept",
+        "creeped",
+        "creep"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "creep-p3",
+      "verbId": "creep",
+      "tense": "past",
+      "level": 3,
+      "sentence": "This morning, a spider ____ (creep) across my pillow.",
+      "answer": "crept",
+      "options": [
+        "crept",
+        "creeped",
+        "creep"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "creep-pp1",
+      "verbId": "creep",
+      "tense": "participle",
+      "level": 3,
+      "sentence": "The cat has ____ (creep) up behind the pigeons.",
+      "answer": "crept",
+      "options": [
+        "crept",
+        "creeped",
+        "creep"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "creep-pp2",
+      "verbId": "creep",
+      "tense": "participle",
+      "level": 3,
+      "sentence": "Green ivy had ____ (creep) all over the old wall.",
+      "answer": "crept",
+      "options": [
+        "crept",
+        "creeped",
+        "creep"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bleed-p1",
+      "verbId": "bleed",
+      "tense": "past",
+      "level": 3,
+      "sentence": "Yesterday, my nose ____ (bleed) for five minutes.",
+      "answer": "bled",
+      "options": [
+        "bled",
+        "bleeded",
+        "bleed"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bleed-p2",
+      "verbId": "bleed",
+      "tense": "past",
+      "level": 3,
+      "sentence": "Last week, Ella's finger ____ (bleed) after a paper cut.",
+      "answer": "bled",
+      "options": [
+        "bled",
+        "bleeded",
+        "bleed"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bleed-p3",
+      "verbId": "bleed",
+      "tense": "past",
+      "level": 3,
+      "sentence": "Two days ago, the colours in my painting ____ (bleed) into each other.",
+      "answer": "bled",
+      "options": [
+        "bled",
+        "bleeded",
+        "bleed"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bleed-pp1",
+      "verbId": "bleed",
+      "tense": "participle",
+      "level": 3,
+      "sentence": "The cut has ____ (bleed) through the plaster.",
+      "answer": "bled",
+      "options": [
+        "bled",
+        "bleeded",
+        "bleed"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bleed-pp2",
+      "verbId": "bleed",
+      "tense": "participle",
+      "level": 3,
+      "sentence": "The ink had ____ (bleed) through the thin paper.",
+      "answer": "bled",
+      "options": [
+        "bled",
+        "bleeded",
+        "bleed"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "send-p1",
+      "verbId": "send",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Yesterday, Hana ____ (send) a postcard to her grandma.",
+      "answer": "sent",
+      "options": [
+        "sent",
+        "sended",
+        "send"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "send-p2",
+      "verbId": "send",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Last week, the school ____ (send) a letter to every family.",
+      "answer": "sent",
+      "options": [
+        "sent",
+        "sended",
+        "send"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "send-p3",
+      "verbId": "send",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Two days ago, Ivo ____ (send) a photo of his new puppy.",
+      "answer": "sent",
+      "options": [
+        "sent",
+        "sended",
+        "send"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "send-pp1",
+      "verbId": "send",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "Have you ____ (send) the invitations?",
+      "answer": "sent",
+      "options": [
+        "sent",
+        "sended",
+        "send"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "send-pp2",
+      "verbId": "send",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "The parcel was ____ (send) by post.",
+      "answer": "sent",
+      "options": [
+        "sent",
+        "sended",
+        "send"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "spend-p1",
+      "verbId": "spend",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Last summer, we ____ (spend) two weeks by the sea.",
+      "answer": "spent",
+      "options": [
+        "spent",
+        "spended",
+        "spend"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "spend-p2",
+      "verbId": "spend",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Yesterday, Jonas ____ (spend) all his pocket money on stickers.",
+      "answer": "spent",
+      "options": [
+        "spent",
+        "spended",
+        "spend"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "spend-p3",
+      "verbId": "spend",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Last weekend, I ____ (spend) the whole afternoon reading.",
+      "answer": "spent",
+      "options": [
+        "spent",
+        "spended",
+        "spend"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "spend-pp1",
+      "verbId": "spend",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "Mum has ____ (spend) hours on this jigsaw.",
+      "answer": "spent",
+      "options": [
+        "spent",
+        "spended",
+        "spend"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "spend-pp2",
+      "verbId": "spend",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "All the money was ____ (spend) on new books for the library.",
+      "answer": "spent",
+      "options": [
+        "spent",
+        "spended",
+        "spend"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "build-p1",
+      "verbId": "build",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Last week, we ____ (build) a snowman in the park.",
+      "answer": "built",
+      "options": [
+        "built",
+        "builded",
+        "build"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "build-p2",
+      "verbId": "build",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Yesterday, Max ____ (build) a tower with forty blocks.",
+      "answer": "built",
+      "options": [
+        "built",
+        "builded",
+        "build"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "build-p3",
+      "verbId": "build",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Long ago, people ____ (build) a castle on the hill above the Danube.",
+      "answer": "built",
+      "options": [
+        "built",
+        "builded",
+        "build"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "build-pp1",
+      "verbId": "build",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "The birds have ____ (build) a nest in our chimney.",
+      "answer": "built",
+      "options": [
+        "built",
+        "builded",
+        "build"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "build-pp2",
+      "verbId": "build",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "The bridge was ____ (build) more than fifty years ago.",
+      "answer": "built",
+      "options": [
+        "built",
+        "builded",
+        "build"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "lend-p1",
+      "verbId": "lend",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Yesterday, Priya ____ (lend) me her blue pen.",
+      "answer": "lent",
+      "options": [
+        "lent",
+        "lended",
+        "lend"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "lend-p2",
+      "verbId": "lend",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Last week, our neighbour ____ (lend) us his ladder.",
+      "answer": "lent",
+      "options": [
+        "lent",
+        "lended",
+        "lend"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "lend-p3",
+      "verbId": "lend",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Two days ago, the library ____ (lend) our class twenty books.",
+      "answer": "lent",
+      "options": [
+        "lent",
+        "lended",
+        "lend"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "lend-pp1",
+      "verbId": "lend",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "Has anyone ____ (lend) you a ruler?",
+      "answer": "lent",
+      "options": [
+        "lent",
+        "lended",
+        "lend"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "lend-pp2",
+      "verbId": "lend",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "The bike was ____ (lend) to me by my cousin.",
+      "answer": "lent",
+      "options": [
+        "lent",
+        "lended",
+        "lend"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bend-p1",
+      "verbId": "bend",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Yesterday, Oskar ____ (bend) down to tie his shoelace.",
+      "answer": "bent",
+      "options": [
+        "bent",
+        "bended",
+        "bend"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bend-p2",
+      "verbId": "bend",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Last night, the wind ____ (bend) the young trees.",
+      "answer": "bent",
+      "options": [
+        "bent",
+        "bended",
+        "bend"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bend-p3",
+      "verbId": "bend",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Two days ago, I ____ (bend) the wire into the shape of a star.",
+      "answer": "bent",
+      "options": [
+        "bent",
+        "bended",
+        "bend"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bend-pp1",
+      "verbId": "bend",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "Someone has ____ (bend) my ruler!",
+      "answer": "bent",
+      "options": [
+        "bent",
+        "bended",
+        "bend"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bend-pp2",
+      "verbId": "bend",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "The spoon was ____ (bend) out of shape.",
+      "answer": "bent",
+      "options": [
+        "bent",
+        "bended",
+        "bend"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "run-p1",
+      "verbId": "run",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Yesterday, Amira ____ (run) all the way home.",
+      "answer": "ran",
+      "options": [
+        "ran",
+        "runned",
+        "run"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "run-p2",
+      "verbId": "run",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last week, our dog ____ (run) after a squirrel.",
+      "answer": "ran",
+      "options": [
+        "ran",
+        "runned",
+        "run"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "run-p3",
+      "verbId": "run",
+      "tense": "past",
+      "level": 1,
+      "sentence": "At sports day last year, Leo ____ (run) faster than everyone.",
+      "answer": "ran",
+      "options": [
+        "ran",
+        "runned",
+        "run"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "run-pp1",
+      "verbId": "run",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "Have you ever ____ (run) in a race?",
+      "answer": "run",
+      "options": [
+        "run",
+        "runned",
+        "ran"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "run-pp2",
+      "verbId": "run",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "The fox has ____ (run) into the woods.",
+      "answer": "run",
+      "options": [
+        "run",
+        "runned",
+        "ran"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "come-p1",
+      "verbId": "come",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Yesterday, my cousins ____ (come) to stay with us.",
+      "answer": "came",
+      "options": [
+        "came",
+        "comed",
+        "come"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "come-p2",
+      "verbId": "come",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last night, a hedgehog ____ (come) into our garden.",
+      "answer": "came",
+      "options": [
+        "came",
+        "comed",
+        "come"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "come-p3",
+      "verbId": "come",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Two weeks ago, a fire engine ____ (come) to our school.",
+      "answer": "came",
+      "options": [
+        "came",
+        "comed",
+        "come"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "come-pp1",
+      "verbId": "come",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "Spring has ____ (come) early this year.",
+      "answer": "come",
+      "options": [
+        "come",
+        "comed",
+        "came"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "come-pp2",
+      "verbId": "come",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "Has the post ____ (come) yet?",
+      "answer": "come",
+      "options": [
+        "come",
+        "comed",
+        "came"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "become-p1",
+      "verbId": "become",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Last year, Ella ____ (become) the captain of the football team.",
+      "answer": "became",
+      "options": [
+        "became",
+        "becomed",
+        "become"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "become-p2",
+      "verbId": "become",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Yesterday, the sky ____ (become) very dark.",
+      "answer": "became",
+      "options": [
+        "became",
+        "becomed",
+        "become"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "become-p3",
+      "verbId": "become",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Last spring, the tadpoles ____ (become) frogs.",
+      "answer": "became",
+      "options": [
+        "became",
+        "becomed",
+        "become"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "become-pp1",
+      "verbId": "become",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "Ema and Noor have ____ (become) best friends.",
+      "answer": "become",
+      "options": [
+        "become",
+        "becomed",
+        "became"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "become-pp2",
+      "verbId": "become",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "It has ____ (become) much colder this week.",
+      "answer": "become",
+      "options": [
+        "become",
+        "becomed",
+        "became"
+      ],
+      "choiceOnly": true,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tell-p1",
+      "verbId": "tell",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Yesterday, Grandpa ____ (tell) us a funny story.",
+      "answer": "told",
+      "options": [
+        "told",
+        "telled",
+        "tell"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tell-p2",
+      "verbId": "tell",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last week, the teacher ____ (tell) us about the planets.",
+      "answer": "told",
+      "options": [
+        "told",
+        "telled",
+        "tell"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tell-p3",
+      "verbId": "tell",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Two days ago, Mia ____ (tell) me a secret.",
+      "answer": "told",
+      "options": [
+        "told",
+        "telled",
+        "tell"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tell-pp1",
+      "verbId": "tell",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "Have you ____ (tell) your mum about the trip?",
+      "answer": "told",
+      "options": [
+        "told",
+        "telled",
+        "tell"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tell-pp2",
+      "verbId": "tell",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "We were ____ (tell) to wait by the gate.",
+      "answer": "told",
+      "options": [
+        "told",
+        "telled",
+        "tell"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "sell-p1",
+      "verbId": "sell",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last Saturday, we ____ (sell) cakes at the school fair.",
+      "answer": "sold",
+      "options": [
+        "sold",
+        "selled",
+        "sell"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "sell-p2",
+      "verbId": "sell",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Yesterday, the farmer ____ (sell) all his strawberries.",
+      "answer": "sold",
+      "options": [
+        "sold",
+        "selled",
+        "sell"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "sell-p3",
+      "verbId": "sell",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last year, our neighbours ____ (sell) their house.",
+      "answer": "sold",
+      "options": [
+        "sold",
+        "selled",
+        "sell"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "sell-pp1",
+      "verbId": "sell",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "The shop has ____ (sell) out of bread.",
+      "answer": "sold",
+      "options": [
+        "sold",
+        "selled",
+        "sell"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "sell-pp2",
+      "verbId": "sell",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "The old car was ____ (sell) for a hundred euros.",
+      "answer": "sold",
+      "options": [
+        "sold",
+        "selled",
+        "sell"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "find-p1",
+      "verbId": "find",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Yesterday, Lucia ____ (find) a beautiful shell on the beach.",
+      "answer": "found",
+      "options": [
+        "found",
+        "finded",
+        "find"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "find-p2",
+      "verbId": "find",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last week, I ____ (find) a coin under the sofa.",
+      "answer": "found",
+      "options": [
+        "found",
+        "finded",
+        "find"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "find-p3",
+      "verbId": "find",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Two days ago, the police ____ (find) the missing dog.",
+      "answer": "found",
+      "options": [
+        "found",
+        "finded",
+        "find"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "find-pp1",
+      "verbId": "find",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "Have you ____ (find) your glove?",
+      "answer": "found",
+      "options": [
+        "found",
+        "finded",
+        "find"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "find-pp2",
+      "verbId": "find",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "The missing key was ____ (find) in the sand pit.",
+      "answer": "found",
+      "options": [
+        "found",
+        "finded",
+        "find"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bind-p1",
+      "verbId": "bind",
+      "tense": "past",
+      "level": 3,
+      "sentence": "Long ago, people ____ (bind) books with thread and leather.",
+      "answer": "bound",
+      "options": [
+        "bound",
+        "binded",
+        "bind"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bind-p2",
+      "verbId": "bind",
+      "tense": "past",
+      "level": 3,
+      "sentence": "Yesterday, the nurse ____ (bind) Leo's wrist with a bandage.",
+      "answer": "bound",
+      "options": [
+        "bound",
+        "binded",
+        "bind"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bind-p3",
+      "verbId": "bind",
+      "tense": "past",
+      "level": 3,
+      "sentence": "Last week, we ____ (bind) our class poems into a little book.",
+      "answer": "bound",
+      "options": [
+        "bound",
+        "binded",
+        "bind"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bind-pp1",
+      "verbId": "bind",
+      "tense": "participle",
+      "level": 3,
+      "sentence": "The sticks were ____ (bind) together with string.",
+      "answer": "bound",
+      "options": [
+        "bound",
+        "binded",
+        "bind"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "bind-pp2",
+      "verbId": "bind",
+      "tense": "participle",
+      "level": 3,
+      "sentence": "The farmer has ____ (bind) the hay into bales.",
+      "answer": "bound",
+      "options": [
+        "bound",
+        "binded",
+        "bind"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "grind-p1",
+      "verbId": "grind",
+      "tense": "past",
+      "level": 3,
+      "sentence": "Yesterday, Dad ____ (grind) some coffee beans.",
+      "answer": "ground",
+      "options": [
+        "ground",
+        "grinded",
+        "grind"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "grind-p2",
+      "verbId": "grind",
+      "tense": "past",
+      "level": 3,
+      "sentence": "Long ago, the mill ____ (grind) wheat into flour.",
+      "answer": "ground",
+      "options": [
+        "ground",
+        "grinded",
+        "grind"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "grind-p3",
+      "verbId": "grind",
+      "tense": "past",
+      "level": 3,
+      "sentence": "Last week, we ____ (grind) up chalk to make paint.",
+      "answer": "ground",
+      "options": [
+        "ground",
+        "grinded",
+        "grind"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "grind-pp1",
+      "verbId": "grind",
+      "tense": "participle",
+      "level": 3,
+      "sentence": "The pepper was ____ (grind) very finely.",
+      "answer": "ground",
+      "options": [
+        "ground",
+        "grinded",
+        "grind"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "grind-pp2",
+      "verbId": "grind",
+      "tense": "participle",
+      "level": 3,
+      "sentence": "The miller has ____ (grind) all the corn.",
+      "answer": "ground",
+      "options": [
+        "ground",
+        "grinded",
+        "grind"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "stand-p1",
+      "verbId": "stand",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Yesterday, we ____ (stand) in the rain for the bus.",
+      "answer": "stood",
+      "options": [
+        "stood",
+        "standed",
+        "stand"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "stand-p2",
+      "verbId": "stand",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last week, a giraffe ____ (stand) right next to our car at the safari park.",
+      "answer": "stood",
+      "options": [
+        "stood",
+        "standed",
+        "stand"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "stand-p3",
+      "verbId": "stand",
+      "tense": "past",
+      "level": 1,
+      "sentence": "This morning, the whole class ____ (stand) up to sing.",
+      "answer": "stood",
+      "options": [
+        "stood",
+        "standed",
+        "stand"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "stand-pp1",
+      "verbId": "stand",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "I have ____ (stand) here for ages!",
+      "answer": "stood",
+      "options": [
+        "stood",
+        "standed",
+        "stand"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "stand-pp2",
+      "verbId": "stand",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "The old tower has ____ (stand) on this hill for 500 years.",
+      "answer": "stood",
+      "options": [
+        "stood",
+        "standed",
+        "stand"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "understand-p1",
+      "verbId": "understand",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Yesterday, Felix finally ____ (understand) long division.",
+      "answer": "understood",
+      "options": [
+        "understood",
+        "understanded",
+        "understand"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "understand-p2",
+      "verbId": "understand",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Last week, nobody ____ (understand) the joke.",
+      "answer": "understood",
+      "options": [
+        "understood",
+        "understanded",
+        "understand"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "understand-p3",
+      "verbId": "understand",
+      "tense": "past",
+      "level": 2,
+      "sentence": "When I arrived last year, I ____ (understand) only a few words of Slovak.",
+      "answer": "understood",
+      "options": [
+        "understood",
+        "understanded",
+        "understand"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "understand-pp1",
+      "verbId": "understand",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "Have you ____ (understand) the instructions?",
+      "answer": "understood",
+      "options": [
+        "understood",
+        "understanded",
+        "understand"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "understand-pp2",
+      "verbId": "understand",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "The message was ____ (understand) by everyone.",
+      "answer": "understood",
+      "options": [
+        "understood",
+        "understanded",
+        "understand"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "dig-p1",
+      "verbId": "dig",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Yesterday, the dog ____ (dig) a hole in the garden.",
+      "answer": "dug",
+      "options": [
+        "dug",
+        "digged",
+        "dig"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "dig-p2",
+      "verbId": "dig",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Last week, we ____ (dig) up potatoes at the school farm.",
+      "answer": "dug",
+      "options": [
+        "dug",
+        "digged",
+        "dig"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "dig-p3",
+      "verbId": "dig",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Long ago, people ____ (dig) for gold in these hills.",
+      "answer": "dug",
+      "options": [
+        "dug",
+        "digged",
+        "dig"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "dig-pp1",
+      "verbId": "dig",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "The mole has ____ (dig) tunnels all over the lawn.",
+      "answer": "dug",
+      "options": [
+        "dug",
+        "digged",
+        "dig"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "dig-pp2",
+      "verbId": "dig",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "A deep pond was ____ (dig) behind the school.",
+      "answer": "dug",
+      "options": [
+        "dug",
+        "digged",
+        "dig"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "stick-p1",
+      "verbId": "stick",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Yesterday, Zara ____ (stick) stars all over her book.",
+      "answer": "stuck",
+      "options": [
+        "stuck",
+        "sticked",
+        "stick"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "stick-p2",
+      "verbId": "stick",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Last week, my zip ____ (stick) halfway up.",
+      "answer": "stuck",
+      "options": [
+        "stuck",
+        "sticked",
+        "stick"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "stick-p3",
+      "verbId": "stick",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Two days ago, I ____ (stick) a plaster on my knee.",
+      "answer": "stuck",
+      "options": [
+        "stuck",
+        "sticked",
+        "stick"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "stick-pp1",
+      "verbId": "stick",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "Someone has ____ (stick) chewing gum under the desk!",
+      "answer": "stuck",
+      "options": [
+        "stuck",
+        "sticked",
+        "stick"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "stick-pp2",
+      "verbId": "stick",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "The photos were ____ (stick) into an album.",
+      "answer": "stuck",
+      "options": [
+        "stuck",
+        "sticked",
+        "stick"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "pay-p1",
+      "verbId": "pay",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Yesterday, Dad ____ (pay) for our ice creams.",
+      "answer": "paid",
+      "options": [
+        "paid",
+        "payed",
+        "pay"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "pay-p2",
+      "verbId": "pay",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Last week, Grandma ____ (pay) me two euros for washing her car.",
+      "answer": "paid",
+      "options": [
+        "paid",
+        "payed",
+        "pay"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "pay-p3",
+      "verbId": "pay",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Two days ago, we ____ (pay) for the tickets online.",
+      "answer": "paid",
+      "options": [
+        "paid",
+        "payed",
+        "pay"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "pay-pp1",
+      "verbId": "pay",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "Have you ____ (pay) for your lunch?",
+      "answer": "paid",
+      "options": [
+        "paid",
+        "payed",
+        "pay"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "pay-pp2",
+      "verbId": "pay",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "The bill was ____ (pay) on time.",
+      "answer": "paid",
+      "options": [
+        "paid",
+        "payed",
+        "pay"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "say-p1",
+      "verbId": "say",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Yesterday, the teacher ____ (say) we could play outside.",
+      "answer": "said",
+      "options": [
+        "said",
+        "sayed",
+        "say"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "say-p2",
+      "verbId": "say",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last night, my little sister ____ (say) her first word.",
+      "answer": "said",
+      "options": [
+        "said",
+        "sayed",
+        "say"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "say-p3",
+      "verbId": "say",
+      "tense": "past",
+      "level": 1,
+      "sentence": "This morning, Grandpa ____ (say) hello to everyone on the bus.",
+      "answer": "said",
+      "options": [
+        "said",
+        "sayed",
+        "say"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "say-pp1",
+      "verbId": "say",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "Have you ____ (say) thank you to Grandma?",
+      "answer": "said",
+      "options": [
+        "said",
+        "sayed",
+        "say"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "say-pp2",
+      "verbId": "say",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "Not a word was ____ (say) during the film.",
+      "answer": "said",
+      "options": [
+        "said",
+        "sayed",
+        "say"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "be-p1",
+      "verbId": "be",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Yesterday, the weather ____ (be) sunny and warm.",
+      "answer": "was",
+      "options": [
+        "was",
+        "were",
+        "been"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true,
+      "notes": {
+        "were": "Nearly. When we talk about one person or thing, Standard English uses was, not were."
+      }
+    },
+    {
+      "id": "be-p2",
+      "verbId": "be",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last night, we ____ (be) very tired after the trip.",
+      "answer": "were",
+      "options": [
+        "were",
+        "was",
+        "been"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true,
+      "notes": {
+        "was": "Nearly. When we talk about more than one person or thing, or about we or you, Standard English uses were, not was."
+      }
+    },
+    {
+      "id": "be-p3",
+      "verbId": "be",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Two days ago, the shops ____ (be) closed.",
+      "answer": "were",
+      "options": [
+        "were",
+        "was",
+        "been"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true,
+      "notes": {
+        "was": "Nearly. When we talk about more than one person or thing, or about we or you, Standard English uses were, not was."
+      }
+    },
+    {
+      "id": "be-pp1",
+      "verbId": "be",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "I have never ____ (be) to London.",
+      "answer": "been",
+      "options": [
+        "been",
+        "was",
+        "being"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "be-pp2",
+      "verbId": "be",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "Have you ____ (be) good today?",
+      "answer": "been",
+      "options": [
+        "been",
+        "was",
+        "being"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "have-p1",
+      "verbId": "have",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Yesterday, we ____ (have) pizza for lunch.",
+      "answer": "had",
+      "options": [
+        "had",
+        "haved",
+        "has"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "have-p2",
+      "verbId": "have",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last week, Nina ____ (have) a sore throat.",
+      "answer": "had",
+      "options": [
+        "had",
+        "haved",
+        "has"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "have-p3",
+      "verbId": "have",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last summer, Grandpa ____ (have) a big birthday party.",
+      "answer": "had",
+      "options": [
+        "had",
+        "haved",
+        "has"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "have-pp1",
+      "verbId": "have",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "We have ____ (have) a lovely day.",
+      "answer": "had",
+      "options": [
+        "had",
+        "haved",
+        "have"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "have-pp2",
+      "verbId": "have",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "Kofi has ____ (have) the same bike since he was six.",
+      "answer": "had",
+      "options": [
+        "had",
+        "haved",
+        "have"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "do-p1",
+      "verbId": "do",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Yesterday, I ____ (do) my homework before tea.",
+      "answer": "did",
+      "options": [
+        "did",
+        "doed",
+        "done"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "do-p2",
+      "verbId": "do",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last week, our class ____ (do) a science experiment with magnets.",
+      "answer": "did",
+      "options": [
+        "did",
+        "doed",
+        "done"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "do-p3",
+      "verbId": "do",
+      "tense": "past",
+      "level": 1,
+      "sentence": "This morning, Dad ____ (do) the washing up.",
+      "answer": "did",
+      "options": [
+        "did",
+        "doed",
+        "done"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "do-pp1",
+      "verbId": "do",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "Have you ____ (do) your reading today?",
+      "answer": "done",
+      "options": [
+        "done",
+        "doed",
+        "did"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "do-pp2",
+      "verbId": "do",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "All the jobs were ____ (do) by lunchtime.",
+      "answer": "done",
+      "options": [
+        "done",
+        "doed",
+        "did"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "go-p1",
+      "verbId": "go",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last weekend, we ____ (go) to the castle.",
+      "answer": "went",
+      "options": [
+        "went",
+        "goed",
+        "gone"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "go-p2",
+      "verbId": "go",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Yesterday, Ema ____ (go) to the dentist.",
+      "answer": "went",
+      "options": [
+        "went",
+        "goed",
+        "gone"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "go-p3",
+      "verbId": "go",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Two days ago, the whole school ____ (go) on a trip to the theatre.",
+      "answer": "went",
+      "options": [
+        "went",
+        "goed",
+        "gone"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "go-pp1",
+      "verbId": "go",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "Grandma has ____ (go) to the market.",
+      "answer": "gone",
+      "options": [
+        "gone",
+        "goed",
+        "went"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "go-pp2",
+      "verbId": "go",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "The children have ____ (go) home.",
+      "answer": "gone",
+      "options": [
+        "gone",
+        "goed",
+        "went"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "make-p1",
+      "verbId": "make",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Yesterday, we ____ (make) a volcano out of clay.",
+      "answer": "made",
+      "options": [
+        "made",
+        "maked",
+        "make"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "make-p2",
+      "verbId": "make",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last night, Mum ____ (make) soup for dinner.",
+      "answer": "made",
+      "options": [
+        "made",
+        "maked",
+        "make"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "make-p3",
+      "verbId": "make",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last week, Jonas ____ (make) a bird box for the garden.",
+      "answer": "made",
+      "options": [
+        "made",
+        "maked",
+        "make"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "make-pp1",
+      "verbId": "make",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "Have you ____ (make) your bed?",
+      "answer": "made",
+      "options": [
+        "made",
+        "maked",
+        "make"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "make-pp2",
+      "verbId": "make",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "This scarf was ____ (make) by my grandma.",
+      "answer": "made",
+      "options": [
+        "made",
+        "maked",
+        "make"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "get-p1",
+      "verbId": "get",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Yesterday, I ____ (get) a letter from my pen pal.",
+      "answer": "got",
+      "options": [
+        "got",
+        "getted",
+        "gets"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "get-p2",
+      "verbId": "get",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last week, Leo ____ (get) a new bike for his birthday.",
+      "answer": "got",
+      "options": [
+        "got",
+        "getted",
+        "gets"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "get-p3",
+      "verbId": "get",
+      "tense": "past",
+      "level": 1,
+      "sentence": "This morning, we ____ (get) to school very early.",
+      "answer": "got",
+      "options": [
+        "got",
+        "getted",
+        "gets"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "get-pp1",
+      "verbId": "get",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "Have you ____ (get) your coat?",
+      "answer": "got",
+      "options": [
+        "got",
+        "getted",
+        "get"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "get-pp2",
+      "verbId": "get",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "It has ____ (get) dark outside.",
+      "answer": "got",
+      "options": [
+        "got",
+        "getted",
+        "get"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "see-p1",
+      "verbId": "see",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last night, we ____ (see) a shooting star.",
+      "answer": "saw",
+      "options": [
+        "saw",
+        "seed",
+        "seen"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "see-p2",
+      "verbId": "see",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Yesterday, Rafael ____ (see) a deer in the forest.",
+      "answer": "saw",
+      "options": [
+        "saw",
+        "seed",
+        "seen"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "see-p3",
+      "verbId": "see",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Two days ago, I ____ (see) a rainbow over the river.",
+      "answer": "saw",
+      "options": [
+        "saw",
+        "seed",
+        "seen"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "see-pp1",
+      "verbId": "see",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "Have you ever ____ (see) a real whale?",
+      "answer": "seen",
+      "options": [
+        "seen",
+        "seed",
+        "saw"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "see-pp2",
+      "verbId": "see",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "The comet was ____ (see) all over Europe.",
+      "answer": "seen",
+      "options": [
+        "seen",
+        "seed",
+        "saw"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "hold-p1",
+      "verbId": "hold",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Yesterday, Tara ____ (hold) a baby chick in her hands.",
+      "answer": "held",
+      "options": [
+        "held",
+        "holded",
+        "hold"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "hold-p2",
+      "verbId": "hold",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Last week, our school ____ (hold) a sports day.",
+      "answer": "held",
+      "options": [
+        "held",
+        "holded",
+        "hold"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "hold-p3",
+      "verbId": "hold",
+      "tense": "past",
+      "level": 2,
+      "sentence": "At the concert last night, Ivo ____ (hold) the flag.",
+      "answer": "held",
+      "options": [
+        "held",
+        "holded",
+        "hold"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "hold-pp1",
+      "verbId": "hold",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "Have you ever ____ (hold) a snake?",
+      "answer": "held",
+      "options": [
+        "held",
+        "holded",
+        "hold"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "hold-pp2",
+      "verbId": "hold",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "The match was ____ (hold) in the new stadium.",
+      "answer": "held",
+      "options": [
+        "held",
+        "holded",
+        "hold"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "win-p1",
+      "verbId": "win",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Yesterday, our team ____ (win) the football match.",
+      "answer": "won",
+      "options": [
+        "won",
+        "winned",
+        "win"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "win-p2",
+      "verbId": "win",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last year, Priya ____ (win) a prize for her poem.",
+      "answer": "won",
+      "options": [
+        "won",
+        "winned",
+        "win"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "win-p3",
+      "verbId": "win",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Two days ago, Max ____ (win) the spelling quiz.",
+      "answer": "won",
+      "options": [
+        "won",
+        "winned",
+        "win"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "win-pp1",
+      "verbId": "win",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "Have you ever ____ (win) a medal?",
+      "answer": "won",
+      "options": [
+        "won",
+        "winned",
+        "win"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "win-pp2",
+      "verbId": "win",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "The cup was ____ (win) by the youngest team.",
+      "answer": "won",
+      "options": [
+        "won",
+        "winned",
+        "win"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "lose-p1",
+      "verbId": "lose",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Yesterday, I ____ (lose) my favourite pencil.",
+      "answer": "lost",
+      "options": [
+        "lost",
+        "losed",
+        "lose"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "lose-p2",
+      "verbId": "lose",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last week, our team ____ (lose) the match by one goal.",
+      "answer": "lost",
+      "options": [
+        "lost",
+        "losed",
+        "lose"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "lose-p3",
+      "verbId": "lose",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Two days ago, Sami ____ (lose) a tooth.",
+      "answer": "lost",
+      "options": [
+        "lost",
+        "losed",
+        "lose"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "lose-pp1",
+      "verbId": "lose",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "Have you ____ (lose) something?",
+      "answer": "lost",
+      "options": [
+        "lost",
+        "losed",
+        "lose"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "lose-pp2",
+      "verbId": "lose",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "The ring was ____ (lose) in the snow.",
+      "answer": "lost",
+      "options": [
+        "lost",
+        "losed",
+        "lose"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "shoot-p1",
+      "verbId": "shoot",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Yesterday, Ella ____ (shoot) the ball straight into the net.",
+      "answer": "shot",
+      "options": [
+        "shot",
+        "shooted",
+        "shoot"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "shoot-p2",
+      "verbId": "shoot",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Last night, a firework ____ (shoot) high into the sky.",
+      "answer": "shot",
+      "options": [
+        "shot",
+        "shooted",
+        "shoot"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "shoot-p3",
+      "verbId": "shoot",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Last spring, new green leaves ____ (shoot) up from the soil.",
+      "answer": "shot",
+      "options": [
+        "shot",
+        "shooted",
+        "shoot"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "shoot-pp1",
+      "verbId": "shoot",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "Viktor has ____ (shoot) three goals this season.",
+      "answer": "shot",
+      "options": [
+        "shot",
+        "shooted",
+        "shoot"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "shoot-pp2",
+      "verbId": "shoot",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "The film was ____ (shoot) in the mountains.",
+      "answer": "shot",
+      "options": [
+        "shot",
+        "shooted",
+        "shoot"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "hear-p1",
+      "verbId": "hear",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last night, I ____ (hear) a strange noise in the attic.",
+      "answer": "heard",
+      "options": [
+        "heard",
+        "heared",
+        "hear"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "hear-p2",
+      "verbId": "hear",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Yesterday, we ____ (hear) a woodpecker in the park.",
+      "answer": "heard",
+      "options": [
+        "heard",
+        "heared",
+        "hear"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "hear-p3",
+      "verbId": "hear",
+      "tense": "past",
+      "level": 1,
+      "sentence": "This morning, Noor ____ (hear) the good news.",
+      "answer": "heard",
+      "options": [
+        "heard",
+        "heared",
+        "hear"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "hear-pp1",
+      "verbId": "hear",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "Have you ____ (hear) the new song?",
+      "answer": "heard",
+      "options": [
+        "heard",
+        "heared",
+        "hear"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "hear-pp2",
+      "verbId": "hear",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "A loud bang was ____ (hear) across the town.",
+      "answer": "heard",
+      "options": [
+        "heard",
+        "heared",
+        "hear"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "mean-p1",
+      "verbId": "mean",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Yesterday, I ____ (mean) to call Grandma.",
+      "answer": "meant",
+      "options": [
+        "meant",
+        "meaned",
+        "mean"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "mean-p2",
+      "verbId": "mean",
+      "tense": "past",
+      "level": 2,
+      "sentence": "Last week, the red flag on the beach ____ (mean) no swimming.",
+      "answer": "meant",
+      "options": [
+        "meant",
+        "meaned",
+        "mean"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "mean-p3",
+      "verbId": "mean",
+      "tense": "past",
+      "level": 2,
+      "sentence": "This morning, I ____ (mean) to bring my recorder.",
+      "answer": "meant",
+      "options": [
+        "meant",
+        "meaned",
+        "mean"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "mean-pp1",
+      "verbId": "mean",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "This seat was ____ (mean) for Grandma.",
+      "answer": "meant",
+      "options": [
+        "meant",
+        "meaned",
+        "mean"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "mean-pp2",
+      "verbId": "mean",
+      "tense": "participle",
+      "level": 2,
+      "sentence": "The present was ____ (mean) as a surprise.",
+      "answer": "meant",
+      "options": [
+        "meant",
+        "meaned",
+        "mean"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "sit-p1",
+      "verbId": "sit",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Yesterday, we ____ (sit) under a tree to eat lunch.",
+      "answer": "sat",
+      "options": [
+        "sat",
+        "sitted",
+        "sit"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "sit-p2",
+      "verbId": "sit",
+      "tense": "past",
+      "level": 1,
+      "sentence": "Last night, a frog ____ (sit) on our doorstep.",
+      "answer": "sat",
+      "options": [
+        "sat",
+        "sitted",
+        "sit"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "sit-p3",
+      "verbId": "sit",
+      "tense": "past",
+      "level": 1,
+      "sentence": "This morning, Hana ____ (sit) next to her new friend.",
+      "answer": "sat",
+      "options": [
+        "sat",
+        "sitted",
+        "sit"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN3-VRB-3",
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "sit-pp1",
+      "verbId": "sit",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "Have you ever ____ (sit) on a camel?",
+      "answer": "sat",
+      "options": [
+        "sat",
+        "sitted",
+        "sit"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "sit-pp2",
+      "verbId": "sit",
+      "tense": "participle",
+      "level": 1,
+      "sentence": "The cat has ____ (sit) by the window all morning.",
+      "answer": "sat",
+      "options": [
+        "sat",
+        "sitted",
+        "sit"
+      ],
+      "choiceOnly": false,
+      "objectives": [
+        "EN4-VRB-2"
+      ],
+      "reviewed": true
+    }
+  ]
+}

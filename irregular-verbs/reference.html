@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verb Families Table</title>
+<link rel="icon" href="../hub/mascot.svg">
+<link rel="stylesheet" href="../hub/hub.css">
+<style>
+  .fams { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 380px), 1fr)); gap: 18px; }
+  .fam { break-inside: avoid; }
+  .fam h2 { margin: 0 0 2px; font-size: 22px; color: var(--cis-blue); }
+  .fam .hint { margin: 0 0 8px; color: var(--muted); font-size: 16px; }
+  table { width: 100%; border-collapse: collapse; font-size: 18px; }
+  th, td { text-align: left; padding: 5px 6px; border-bottom: 1px solid var(--line); }
+  th { font-size: 14px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+  td.lv { color: var(--muted); font-size: 15px; white-space: nowrap; }
+  tr.unrev td { background: #fff3c4; }
+  @media screen and (max-width: 480px) {
+    .fam.panel { padding-left: 14px; padding-right: 14px; }
+    table { font-size: 16px; } th, td { padding: 4px 4px; } th { font-size: 12px; }
+  }
+  .tools { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin-bottom: 18px; }
+  .tools label { font-weight: 600; }
+  .tools select { font: inherit; padding: 6px 10px; border-radius: 10px; border: 2px solid var(--line); }
+  .note-card { background: #fffaf0; border: 3px solid var(--yellow); border-radius: 18px; padding: 14px 16px; }
+  @media print {
+    .hero, footer, .tools, .banner { display: none !important; }
+    body { background: #fff; font-size: 13px; }
+    main { margin: 0; max-width: none; padding: 0; }
+    .print-title { display: block !important; margin: 0 0 8px; font-size: 22px; }
+    .panel { box-shadow: none; padding: 6px; border: 1px solid #ccc; border-radius: 8px; }
+    .fams { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    table { font-size: 12px; } th, td { padding: 2px 4px; }
+    .fam h2 { font-size: 15px; } .fam .hint { font-size: 11px; }
+  }
+</style>
+</head>
+<body>
+<header class="hero small">
+  <img class="lion" src="../hub/mascot-white.svg" alt="">
+  <div class="hero-inner">
+    <div class="topline"><a class="pill" href="index.html">‹ Irregular Verbs</a></div>
+    <div class="hero-text"><p class="eyebrow">Irregular Verbs</p><h1>Verb Families <span class="hl">Table</span></h1></div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 34 C 240 0, 480 60, 720 30 S 1200 0, 1440 28 V60 H0 Z" fill="#f0ebfb"/></svg>
+</header>
+<main>
+  <h1 class="print-title" style="display:none;color:var(--ink);text-shadow:none">Irregular verbs by family</h1>
+  <div class="tools panel">
+    <label for="lv">Show:</label>
+    <select id="lv"><option value="3">All levels</option><option value="1">Level 1 only</option><option value="2">Levels 1 and 2</option></select>
+    <button class="btn primary" type="button" onclick="print()">🖨 Print</button>
+  </div>
+  <div id="out"><p class="panel">Loading…</p></div>
+</main>
+<footer><img src="../hub/mascot.svg" alt=""><p><b>Cambridge International School Bratislava</b>English Hub</p></footer>
+<script src="../config.js"></script>
+<script src="../engine/common.js"></script>
+<script>
+'use strict';
+(async () => {
+  const { esc } = EH, out = document.getElementById('out'), sel = document.getElementById('lv');
+  let data;
+  try { data = await EH.load('../data/irregular-verbs/verbs.json'); }
+  catch (e) { out.innerHTML = '<p class="panel">Sorry, the table could not load.</p>'; return; }
+  const verbs = data.verbs.filter(EH.visible);
+  function draw() {
+    const L = +sel.value;
+    const read = verbs.find(v => v.id === 'read');
+    out.innerHTML = `<div class="fams">${data.families.map(f => {
+      const vs = verbs.filter(v => v.family === f.id && v.level <= L && v.itemsAllowed !== false);
+      if (!vs.length) return '';
+      return `<section class="panel fam"><h2>${esc(f.title)}</h2><p class="hint">${esc(f.hint)}</p>
+        <table><thead><tr><th>Verb</th><th>Past</th><th>Has / have</th><th><span class="sr-only">Level</span></th></tr></thead><tbody>
+        ${vs.map(v => `<tr${v.reviewed ? '' : ' class="unrev" title="Not reviewed yet"'}><td>${esc(v.base)}</td><td><b>${esc(v.past.join(' / '))}</b></td><td>${esc(v.participle.join(' / '))}</td><td class="lv">L${v.level}</td></tr>`).join('')}
+        </tbody></table></section>`;
+    }).join('')}</div>
+    ${read && read.level <= L ? `<div class="note-card" style="margin-top:18px"><h2 style="margin:0 0 6px;font-size:22px">📖 read, read, read</h2><p style="margin:0">${esc(read.noteCard)}</p></div>` : ''}`;
+  }
+  sel.addEventListener('change', draw);
+  draw();
+})();
+EH.offline('../sw.js');
+</script>
+</body>
+</html>

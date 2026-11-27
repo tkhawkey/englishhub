@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>English Hub</title>
+<meta name="description" content="English skills practice from Cambridge International School Bratislava.">
+<link rel="icon" href="hub/mascot.svg">
+<link rel="stylesheet" href="hub/hub.css">
+</head>
+<body>
+
+<header class="hero">
+  <img class="lion" src="hub/mascot-white.svg" alt="">
+  <div class="hero-inner">
+    <div class="topline">
+      <img class="logo" src="hub/logo-horizontal-white.png" alt="Cambridge International School Bratislava">
+      <span class="pill">Year 5</span>
+    </div>
+    <div class="hero-text">
+      <p class="eyebrow">English skills</p>
+      <h1>English <span class="hl">Hub</span></h1>
+      <p class="sub">Pick an activity to find out what it does, then start practising. You can choose an easier or harder level at any time.</p>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 34 C 240 0, 480 60, 720 30 S 1200 0, 1440 28 V60 H0 Z" fill="#f0ebfb"/>
+  </svg>
+</header>
+
+<main id="zones" aria-live="polite">
+  <p class="panel">Loading…</p>
+</main>
+
+<footer>
+  <img src="hub/mascot.svg" alt="">
+  <p><b>Cambridge International School Bratislava</b>English skills practice. Works on tablets and laptops.
+    <span class="small">Written by teachers at CIS Bratislava to support our English curriculum. Not produced or endorsed by any exam board.</span>
+    <span class="small">No names, no accounts: your progress is kept only on this device.</span>
+    <span class="small" id="offline-status" hidden></span></p>
+</footer>
+
+<script src="config.js"></script>
+<script src="engine/common.js"></script>
+<script>
+'use strict';
+(async () => {
+  const { esc } = EH;
+  const root = document.getElementById('zones');
+  const teacher = new URLSearchParams(location.search).has('all');   // ?all shows the teacher notes
+  let data, objectives;
+  try {
+    [data, objectives] = await Promise.all([EH.load('data/activities.json'), EH.load('data/objectives.json')]);
+  } catch (e) {
+    root.innerHTML = '<p class="panel">Sorry, the activities could not load. Check the internet connection and try again.</p>';
+    return;
+  }
+  const objText = Object.fromEntries(objectives.objectives.map(o => [o.code, o.text]));
+  const levelText = ls => ls.length === 1 ? `Level ${ls[0]}` : `Levels ${ls[0]} to ${ls[ls.length - 1]}`;
+  const acts = data.activities.filter(EH.visible);
+
+  // Zones with no activities are not drawn, so pupils never see empty sections.
+  root.innerHTML = data.zones.map(z => {
+    const list = acts.filter(a => a.zone === z.id);
+    if (!list.length) return '';
+    return `<section class="zone" aria-labelledby="zone-${z.id}">
+      <div class="zone-title"><h2 id="zone-${z.id}">${esc(z.title)}</h2><p>${esc(z.blurb)}</p></div>
+      <div class="cards">${list.map(a => `
+        <button class="card" type="button" data-id="${esc(a.id)}" style="--accent:${esc(a.accent || 'var(--cis-blue)')}">
+          <span class="tab">${esc(a.skill)}</span>
+          ${a.motif ? `<span class="motif" aria-hidden="true">${a.motif.map((w, i) => `${i ? '<span class="arrow">→</span>' : ''}<span class="w${i ? ' hl' : ''}">${esc(w)}</span>`).join('')}</span>` : ''}
+          <h3>${a.icon ? `<span aria-hidden="true">${a.icon}</span> ` : ''}${esc(a.title)}</h3>
+          <p>${esc(a.description)}</p>
+          <span class="chip">${levelText(a.levels)}</span>
+          <span class="more">Tap to find out more ›</span>
+        </button>`).join('')}</div>
+    </section>`;
+  }).join('') || '<p class="panel">New activities are coming soon.</p>';
+
+  root.addEventListener('click', e => {
+    const card = e.target.closest('.card');
+    if (!card) return;
+    const a = acts.find(x => x.id === card.dataset.id);
+    EH.modal({
+      tab: 'How to use this activity', title: a.title,
+      html: `<p>${esc(a.howTo)}</p>
+        <p><b>What is inside:</b></p><ul>${a.parts.map(p => `<li><b>${esc(p.title)}</b>: ${esc(p.description)}</li>`).join('')}</ul>
+        <p>${levelText(a.levels)}. Year 5 usually starts on Level ${a.defaultLevel}.</p>
+        <details class="teachers"${teacher ? ' open' : ''}><summary>For teachers</summary>
+          ${a.objectives.map(c => `<p><b>${esc(c)}</b> ${esc(objText[c] || '')}</p>`).join('')}
+          <p>This skill is taught in earlier years, so here it is consolidation rather than new Year 5 learning.</p>
+        </details>`,
+      buttons: [{ label: 'Back' }, { label: 'Start ›', cls: 'go', href: a.href }],
+    });
+  });
+
+  EH.offline('sw.js');
+})();
+</script>
+</body>
+</html>

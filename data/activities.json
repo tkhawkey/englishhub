@@ -1,0 +1,79 @@
+{
+  "_about": "Every activity on the hub. A zone with no activities is not shown.",
+  "zones": [
+    {
+      "id": "explore",
+      "title": "Explore",
+      "blurb": "Short labs to explore how English works."
+    },
+    {
+      "id": "train",
+      "title": "Train",
+      "blurb": "Quick practice to make skills stick."
+    },
+    {
+      "id": "read",
+      "title": "Read",
+      "blurb": "Read a text, then try the tasks."
+    }
+  ],
+  "activities": [
+    {
+      "id": "irregular-verbs",
+      "zone": "train",
+      "skill": "Verbs",
+      "title": "Irregular Verbs",
+      "href": "irregular-verbs/index.html",
+      "description": "Sort verbs into families, fill the gaps and spot the wrong verb.",
+      "howTo": "Some verbs do not just add -ed for the past. First, sort them into families that change in the same way. Then fill the gaps in sentences, and find the wrong verbs in short stories. Pick Level 1, 2 or 3. The verbs you find tricky come back more often until you know them.",
+      "levels": [
+        1,
+        2,
+        3
+      ],
+      "defaultLevel": 2,
+      "objectives": [
+        "EN3-VRB-1",
+        "EN3-VRB-2",
+        "EN3-VRB-3",
+        "EN4-VRB-1",
+        "EN4-VRB-2",
+        "EN5-STD-1"
+      ],
+      "parts": [
+        {
+          "id": "families",
+          "type": "sort",
+          "title": "Meet the Families",
+          "description": "Sort the verbs into families that change in the same way."
+        },
+        {
+          "id": "fill",
+          "type": "gap-fill",
+          "title": "Fill the Gap",
+          "description": "Write the right form of the verb in each sentence."
+        },
+        {
+          "id": "spot",
+          "type": "spot-error",
+          "title": "Spot the Wrong Verb",
+          "description": "Find the verbs that are not Standard English, then fix them."
+        },
+        {
+          "id": "reference",
+          "type": "reference",
+          "title": "Verb Families Table",
+          "description": "Every verb, sorted by family. You can print it."
+        }
+      ],
+      "reviewed": true,
+      "icon": "🔁",
+      "accent": "#7a4fe0",
+      "motif": [
+        "think",
+        "thought",
+        "thought"
+      ]
+    }
+  ]
+}

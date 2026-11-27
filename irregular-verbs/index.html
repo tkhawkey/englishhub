@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Irregular Verbs</title>
+<link rel="icon" href="../hub/mascot.svg">
+<link rel="stylesheet" href="../hub/hub.css">
+<link rel="stylesheet" href="../engine/engine.css">
+<style>
+  .levels { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+  @media (max-width: 700px) { .levels { grid-template-columns: 1fr; } }
+  .level {
+    text-align: left; border: 0; border-radius: 16px; padding: 12px 14px; background: var(--soft); cursor: pointer;
+    box-shadow: inset 0 0 0 2px var(--line);
+  }
+  .level b { display: block; font-size: 21px; }
+  .level span { color: var(--muted); font-size: 16px; }
+  .level[aria-pressed="true"] { background: var(--cis-blue); color: #fff; box-shadow: 0 4px 0 var(--cis-blue-dark); }
+  .level[aria-pressed="true"] span { color: #dfe5ff; }
+  .level[aria-pressed="true"] b::after { content: '  ✓ chosen'; font-size: 15px; font-weight: 600; color: var(--yellow); }
+  .acts { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; margin-top: 18px; }
+  .act { text-align: left; border: 3px solid #fff; border-radius: 20px; padding: 16px; background: #fff; cursor: pointer; text-decoration: none; display: flex; flex-direction: column; gap: 4px;
+         box-shadow: 0 6px 0 var(--line); }
+  .act:hover { border-color: var(--purple); }
+  .act .em { font-size: 34px; line-height: 1; }
+  .act b { font-size: 22px; }
+  .act span { color: var(--muted); font-size: 16px; }
+  .row { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+  .toggle { display: inline-flex; gap: 10px; align-items: center; font-weight: 600; cursor: pointer; }
+  .toggle input { width: 26px; height: 26px; accent-color: var(--cis-blue); }
+  h2.sec { margin: 0 0 12px; font-size: 24px; }
+  .stack > * + * { margin-top: 18px; }
+  .note-card { background: #fffaf0; border: 3px solid var(--yellow); border-radius: 18px; padding: 14px 16px; }
+  .note-card h3 { margin: 0 0 6px; }
+</style>
+</head>
+<body>
+
+<header class="hero small">
+  <img class="lion" src="../hub/mascot-white.svg" alt="">
+  <div class="hero-inner">
+    <div class="topline">
+      <a class="pill" href="../index.html">🏠 English Hub</a>
+    </div>
+    <div class="hero-text">
+      <p class="eyebrow">Train · Verbs</p>
+      <h1>Irregular <span class="hl">Verbs</span></h1>
+      <p class="sub">Some verbs do not just add -ed. Learn them in families.</p>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 34 C 240 0, 480 60, 720 30 S 1200 0, 1440 28 V60 H0 Z" fill="#f0ebfb"/>
+  </svg>
+</header>
+
+<main>
+  <div id="app" class="stack"><p class="panel">Loading…</p></div>
+</main>
+
+<footer>
+  <img src="../hub/mascot.svg" alt="">
+  <p><b>Cambridge International School Bratislava</b>English Hub
+    <span class="small">Your progress is kept only on this device. It holds the verbs and their boxes, nothing about you.</span>
+    <span class="small" id="offline-status" hidden></span></p>
+</footer>
+
+<script src="../config.js"></script>
+<script src="../engine/common.js"></script>
+<script src="../engine/marking.js"></script>
+<script src="../engine/leitner.js"></script>
+<script src="../engine/types.js"></script>
+<script>
+'use strict';
+/* Irregular Verbs: menu, Meet the Families, Fill the Gap, Spot the Wrong Verb.
+   Content: ../data/irregular-verbs/*.json. Saved on the device: KEY = { level, session, boxes: { verbId: box } }. */
+const KEY = 'englishhub.irregularVerbs.v1';
+const app = document.getElementById('app');
+const { esc, cap } = EH;
+let D, S, timerOn = false;   // D = data, S = saved state. The stopwatch choice is not saved.
+
+const LEVELS = {
+  1: { name: 'Level 1', text: 'The most common verbs. Choose from three answers.' },
+  2: { name: 'Level 2', text: 'Common verbs. Type the answer.' },
+  3: { name: 'Level 3', text: 'Less common verbs too, plus sentences with has, have, had, was and were. Type the answer.' },
+};
+const save = () => EH.store.set(KEY, S);
+const verb = id => D.verbs.find(v => v.id === id);
+
+// ---------- what is available at a level (levels are cumulative) ----------
+const verbsAt = L => D.verbs.filter(v => v.level <= L && v.itemsAllowed !== false);
+const itemsFor = (v, L) => D.gapItems.filter(i => i.verbId === v.id && (L === 3 || i.tense === 'past'));
+const gapVerbsAt = L => verbsAt(L).filter(v => itemsFor(v, L).length);
+
+// ---------- menu ----------
+function menu() {
+  const L = S.level, vs = gapVerbsAt(L);
+  const n = b => vs.filter(v => (S.boxes[v.id] || 0) === b).length;
+  app.innerHTML = `
+    <section class="panel">
+      <h2 class="sec">Choose your level</h2>
+      <div class="levels">${[1, 2, 3].map(l => `<button type="button" class="level" data-level="${l}" aria-pressed="${l === L}">
+        <b>${LEVELS[l].name}</b><span>${LEVELS[l].text}</span></button>`).join('')}</div>
+      <div class="acts">
+        <a class="act" href="#families"><span class="em" aria-hidden="true">👪</span><b>Meet the Families</b><span>Sort verbs into families that change in the same way.</span></a>
+        <a class="act" href="#fill"><span class="em" aria-hidden="true">✏️</span><b>Fill the Gap</b><span>Ten sentences. Tricky verbs come back more often.</span></a>
+        <a class="act" href="#spot"><span class="em" aria-hidden="true">🔍</span><b>Spot the Wrong Verb</b><span>Find the verbs that are not Standard English, then fix them.</span></a>
+        <a class="act" href="reference.html"><span class="em" aria-hidden="true">📋</span><b>Verb Families Table</b><span>Every verb, sorted by family. You can print it.</span></a>
+      </div>
+      <div class="row" style="margin-top:16px">
+        <label class="toggle"><input type="checkbox" id="timer"${timerOn ? ' checked' : ''}> ⏱ Beat the clock: show a stopwatch in Fill the Gap</label>
+      </div>
+    </section>
+    <section class="panel">
+      <h2 class="sec">Your verb boxes (${LEVELS[L].name})</h2>
+      <p style="margin:0">Get a verb right and it moves up a box. Get it wrong and it goes back to box 1. Box 1 verbs come back every time.</p>
+      <div class="boxes">
+        <div><b>${n(1)}</b>Box 1<br><small>every time</small></div>
+        <div><b>${n(2)}</b>Box 2<br><small>every 2nd time</small></div>
+        <div><b>${n(3)}</b>Box 3<br><small>every 4th time</small></div>
+      </div>
+      <p style="margin:0;color:var(--muted)">${n(0)} verbs at this level you have not tried yet.</p>
+      <div class="actions"><button type="button" class="btn small" id="clear">🗑 Clear my progress</button></div>
+      <details class="teachers"><summary>For teachers</summary>
+        <p>Levels are cumulative: Level 2 includes Level 1 verbs, and Level 3 includes all of them. Has, have, had, was and were sentences appear at Level 3 only. Verbs that do not change (cut, put) are always multiple choice.</p>
+        <p>Nothing is sent anywhere. The device keeps only the level, a session count and each verb's box.</p>
+        <p>This skill is taught in earlier years. Here it is consolidation, not new Year 5 learning.</p>
+      </details>
+    </section>`;
+  app.querySelectorAll('.level').forEach(b => b.addEventListener('click', () => { S.level = +b.dataset.level; save(); menu(); }));
+  app.querySelector('#timer').addEventListener('change', e => { timerOn = e.target.checked; });
+  app.querySelector('#clear').addEventListener('click', () => EH.modal({
+    tab: 'Clear my progress', title: 'Start again?',
+    html: '<p>This empties all your verb boxes on this device. Your level stays the same.</p>',
+    buttons: [{ label: 'Keep my progress' }, { label: 'Yes, clear it', cls: 'primary', onClick: () => {
+      EH.store.remove(KEY); S = EHLeitner.fresh(S.level); save(); menu();
+    } }],
+  }));
+}
+
+// ---------- Meet the Families ----------
+function families() {
+  const L = S.level;
+  const fams = D.families.filter(f => f.sortable).map(f => ({ f, vs: verbsAt(L).filter(v => v.family === f.id) })).filter(x => x.vs.length >= 2);
+  const round = EH.shuffle(fams).slice(0, 3).map(x => ({ f: x.f, vs: EH.shuffle(x.vs).slice(0, 3) }));
+  const items = round.flatMap(x => x.vs.map(v => ({ id: v.id, label: v.base, group: x.f.id })));
+  app.innerHTML = `<section class="panel"><div class="topbar"><a class="btn small" href="#">‹ Menu</a><span class="progress">${LEVELS[L].name}</span></div>
+    <h2 class="sec">👪 Meet the Families</h2><div id="act"></div><div id="after"></div></section>`;
+  EH.types.sort(app.querySelector('#act'), {
+    prompt: 'Tap a verb, then tap the family it belongs to. Say the past out loud to help you: "Yesterday I ..."',
+    groups: round.map(x => ({ id: x.f.id, title: x.f.title, hint: x.f.hint })),
+    items,
+    wrongMessage: it => `Not that family. Try saying "Yesterday I ..." with ${it.label}. How does it change?`,
+    reveal: it => { const v = verb(it.id); return `<span class="forms"><span class="f">${esc(v.base)}</span>→<span class="f">${esc(v.past.join(' / '))}</span>→<span class="f">${esc(v.participle.join(' / '))}</span></span>`; },
+    onComplete: () => {
+      EH.confetti(16);
+      const read = verb('read');
+      const showRead = round.some(x => x.f.id === 'no-change') && read && L >= read.level && EH.visible(read);
+      app.querySelector('#after').innerHTML = `${showRead ? `<div class="note-card" style="margin-top:16px"><h3>📖 Did you know?</h3><p style="margin:0">${esc(read.noteCard)}</p></div>` : ''}
+        <p style="margin:14px 0 0">The three forms are: the verb, the past (yesterday I ...), and the form after has or have.</p>
+        <div class="actions"><button type="button" class="btn go" id="again">More families ›</button><a class="btn" href="#fill">✏️ Fill the Gap</a><a class="btn" href="#">Menu</a></div>`;
+      app.querySelector('#again').addEventListener('click', families);
+    },
+  });
+}
+
+// ---------- Fill the Gap (10 items, spaced practice) ----------
+function fill() {
+  const L = S.level, vs = gapVerbsAt(L);
+  S.session += 1; save();
+  const ids = EHLeitner.pick(vs.map(v => v.id), S, EH.shuffle);
+  const queue = ids.map(id => { const its = itemsFor(verb(id), L); return its[Math.floor(Math.random() * its.length)]; });
+  const results = [], start = Date.now();
+  let i = 0, tick = null;
+  const stopTick = () => { if (tick) clearInterval(tick); tick = null; };
+  const time = ms => { const s = Math.round(ms / 1000), m = Math.floor(s / 60); return m ? `${m} min ${s % 60} s` : `${s} s`; };
+
+  function show() {
+    const it = queue[i], v = verb(it.verbId);
+    const mode = (L === 1 || it.choiceOnly) ? 'choice' : 'type';
+    app.innerHTML = `<section class="panel"><div class="topbar"><a class="btn small" href="#">‹ Menu</a>
+        <span class="progress">Question ${i + 1} of ${queue.length} · ${LEVELS[L].name}</span>${timerOn ? '<span class="stopwatch" aria-label="Stopwatch">0 s</span>' : ''}</div>
+      <div class="progress-bar" aria-hidden="true"><span style="width:${(i / queue.length) * 100}%"></span></div>
+      <h2 class="sec">✏️ Fill the Gap</h2><div id="act"></div><div class="actions" id="next" hidden></div></section>`;
+    if (timerOn) { const sw = app.querySelector('.stopwatch'); stopTick(); const upd = () => { sw.textContent = time(Date.now() - start); }; upd(); tick = setInterval(upd, 1000); }
+    const prompt = mode === 'choice' ? 'Choose the right word for the gap.'
+      : it.tense === 'past' ? 'Write the verb in brackets in the past tense.' : 'Write the form of the verb that goes after has, have, had, was or were.';
+    EH.types.gapFill(app.querySelector('#act'), {
+      prompt, sentence: it.sentence, mode, options: it.options, answer: it.answer,
+      check: typed => EHMarking.mark(typed, it, v, D.feedback),
+      onAnswered: right => {
+        const before = S.boxes[v.id] || 0, after = EHLeitner.answer(S, v.id, right);
+        save(); results.push({ it, v, right, before, after });
+        const nx = app.querySelector('#next'); nx.hidden = false;
+        nx.innerHTML = `<button type="button" class="btn go">${i < queue.length - 1 ? 'Next ›' : 'See how I did ›'}</button>`;
+        const b = nx.querySelector('button'); b.focus();
+        b.addEventListener('click', () => { i++; if (i < queue.length) show(); else summary(); });
+      },
+    });
+  }
+  function summary() {
+    stopTick();
+    const right = results.filter(r => r.right).length, all = results.length;
+    if (right >= Math.ceil(all * 0.8)) EH.confetti();
+    const msg = right === all ? 'Brilliant! Every one right.' : right >= all * 0.7 ? 'Great work! The ones you missed will come back soon.' : 'Good practice. The tricky verbs will come back next time, so you will see them again.';
+    app.innerHTML = `<section class="panel"><div class="topbar"><a class="btn small" href="#">‹ Menu</a><span class="progress">${LEVELS[L].name}</span></div>
+      <p class="summary-big">${right} out of ${all}</p><p style="text-align:center;margin:4px 0 0">${msg}</p>
+      ${timerOn ? `<p style="text-align:center" class="progress">⏱ Time: ${time(Date.now() - start)}</p>` : ''}
+      <div style="margin-top:14px">${results.map(r => `<div class="summary-row"><span class="sym" aria-hidden="true">${r.right ? '✓' : '✗'}</span>
+        <span style="flex:1"><span class="sr-only">${r.right ? 'Right' : 'Not yet'}: </span><b>${esc(r.v.base)}</b> → ${esc(r.it.answer)}</span>
+        <span class="progress">${r.right ? (r.after > (r.before || 1) ? `up to box ${r.after}` : `box ${r.after}`) : 'back to box 1'}</span></div>`).join('')}</div>
+      <div class="actions"><button type="button" class="btn go" id="again">Play again ›</button><a class="btn" href="#">Menu</a></div></section>`;
+    app.querySelector('#again').addEventListener('click', fill);
+    app.querySelector('#again').focus();
+  }
+  if (!queue.length) { app.innerHTML = '<p class="panel">There are no sentences at this level yet. <a href="#">Back to the menu</a></p>'; return; }
+  show();
+}
+
+// ---------- Spot the Wrong Verb ----------
+let lastPassage = null;
+function spot() {
+  const L = S.level;
+  const ps = D.passages.filter(p => p.level <= L);
+  const same = ps.filter(p => p.level === L && p.id !== lastPassage);
+  const pool = same.length ? same : ps.filter(p => p.id !== lastPassage).length ? ps.filter(p => p.id !== lastPassage) : ps;
+  const p = pool[Math.floor(Math.random() * pool.length)];
+  lastPassage = p.id;
+  app.innerHTML = `<section class="panel"><div class="topbar"><a class="btn small" href="#">‹ Menu</a><span class="progress">${LEVELS[L].name}</span></div>
+    <h2 class="sec">🔍 Spot the Wrong Verb: ${esc(p.title)}</h2><div id="act"></div><div id="after"></div></section>`;
+  EH.types.spotError(app.querySelector('#act'), {
+    prompt: `Someone wrote this story, but ${p.errors.length} verbs are not Standard English. Tap each one, then fix it.`,
+    sentences: p.sentences, errors: p.errors, mode: L === 1 ? 'choice' : 'type',
+    optionsFor: e => {
+      const v = verb(e.verbId);
+      const other = [...v.past, ...v.participle, v.base].find(f => f !== e.correct && f !== e.wrong);
+      return [e.correct, e.wrong, other || v.base];
+    },
+    checkFix: (e, typed) => { const t = EHMarking.norm(typed); return !t ? 'empty' : t === EHMarking.norm(e.correct) ? 'right' : 'wrong'; },
+    onComplete: res => {
+      const right = res.filter(r => r.right).length;
+      if (right === res.length) EH.confetti();
+      app.querySelector('#after').innerHTML = `<div style="margin-top:18px"><h3 style="margin:0">${right === res.length ? '🎉 You found and fixed them all!' : `You fixed ${right} of ${res.length} by yourself.`}</h3>
+        <table class="key"><thead><tr><th>Not Standard English</th><th>Standard English</th><th>Why</th></tr></thead><tbody>
+        ${res.map(r => `<tr><td>${esc(r.err.wrong)}</td><td><b>${esc(r.err.correct)}</b></td><td>${esc(r.err.feedback.replace(/^Nearly\. /, ''))}</td></tr>`).join('')}</tbody></table>
+        <div class="actions"><button type="button" class="btn go" id="again">Another story ›</button><a class="btn" href="#">Menu</a></div></div>`;
+      app.querySelector('#again').addEventListener('click', spot);
+    },
+  });
+}
+
+// ---------- start ----------
+function route() {
+  window.scrollTo(0, 0);
+  const h = location.hash.slice(1);
+  if (h === 'families') families(); else if (h === 'fill') fill(); else if (h === 'spot') spot(); else menu();
+}
+(async () => {
+  try {
+    const [v, g, p, f, a] = await Promise.all(['verbs', 'gap-items', 'passages', 'feedback'].map(n => EH.load(`../data/irregular-verbs/${n}.json`)).concat(EH.load('../data/activities.json')));
+    const def = a.activities.find(x => x.id === 'irregular-verbs').defaultLevel || 2;
+    D = { families: v.families, verbs: v.verbs.filter(EH.visible), gapItems: g.gapItems.filter(EH.visible), passages: p.passages.filter(EH.visible), feedback: f };
+    S = EHLeitner.clean(EH.store.get(KEY, null), def);
+    // Unknown verb ids (removed from the data) are dropped from the saved boxes
+    Object.keys(S.boxes).forEach(id => { if (!verb(id)) delete S.boxes[id]; });
+    save();
+  } catch (e) {
+    app.innerHTML = '<p class="panel">Sorry, the verbs could not load. Check the internet connection and try again.</p>';
+    return;
+  }
+  addEventListener('hashchange', route);
+  route();
+})();
+EH.offline('../sw.js');
+</script>
+</body>
+</html>

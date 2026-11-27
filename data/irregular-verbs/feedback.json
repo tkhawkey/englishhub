@@ -1,0 +1,12 @@
+{
+  "_about": "Messages shown after an answer in Fill the Gap. {base} {answer} {typed} are filled in by the page.",
+  "right": "Correct!",
+  "overgeneralised": "Nearly. {Base} is irregular: it changes to {answer}, not {typed}.",
+  "noChange": "Nearly. {Base} does not change. It stays {answer}, not {typed}.",
+  "pastPlusEd": "Nearly. {Typed} has -ed on the end, but the past of {base} is {answer}. It does not need -ed.",
+  "participleForPast": "Nearly. {Typed} needs a helper word such as has or have before it. Here we need {answer}.",
+  "pastForParticiple": "Nearly. After has, have, had, was or were, we need {answer}, not {typed}.",
+  "baseForPast": "Nearly. This happened in the past, so {base} changes to {answer}.",
+  "baseForParticiple": "Nearly. After has, have, had, was or were, {base} changes to {answer}.",
+  "wrong": "Not quite. The answer is {answer}."
+}

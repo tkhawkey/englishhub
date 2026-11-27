@@ -1,0 +1,11 @@
+{
+  "_about": "English Hub objectives, written by teachers at CIS Bratislava. Codes: EN + the year the idea is first taught + area + number. VRB = verbs, STD = Standard English. The mapping to any external curriculum is kept privately by the school and is not part of this site.",
+  "objectives": [
+    { "code": "EN3-VRB-1", "text": "Spot verbs in the past and present tense while reading, including irregular verbs." },
+    { "code": "EN3-VRB-2", "text": "Match common irregular past tense verbs to their present tense." },
+    { "code": "EN3-VRB-3", "text": "Spell and use common irregular verbs correctly in the past tense." },
+    { "code": "EN4-VRB-1", "text": "Notice how writers use verbs to show the past, the present and the future." },
+    { "code": "EN4-VRB-2", "text": "Use the right verb form for the past, the present and the future when writing." },
+    { "code": "EN5-STD-1", "text": "Notice when writing follows Standard English and when it does not." }
+  ]
+}

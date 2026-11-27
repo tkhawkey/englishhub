@@ -1,0 +1,2380 @@
+{
+  "_about": "Irregular verbs for the English Hub. Edit here; the pages read this file. reviewed: false items are hidden from pupils once SHOW_UNREVIEWED is false.",
+  "families": [
+    {
+      "id": "no-change",
+      "title": "No change",
+      "hint": "All three forms are the same: split, split, split.",
+      "sortable": true
+    },
+    {
+      "id": "ought-aught",
+      "title": "-ought and -aught verbs",
+      "hint": "The past ends in -ought or -aught.",
+      "sortable": true
+    },
+    {
+      "id": "i-a-u",
+      "title": "i, a, u verbs",
+      "hint": "The i changes to a for the past, then to u after has or have: shrink, shrank, shrunk.",
+      "sortable": true
+    },
+    {
+      "id": "ew-own",
+      "title": "-ew and -own verbs",
+      "hint": "The past ends in -ew. After has or have, it ends in -own or -awn.",
+      "sortable": true
+    },
+    {
+      "id": "en",
+      "title": "-en verbs",
+      "hint": "After has or have, these end in -en: weave, wove, woven.",
+      "sortable": true
+    },
+    {
+      "id": "ore-orn",
+      "title": "-ore and -orn verbs",
+      "hint": "The past ends in -ore. After has or have, it ends in -orn.",
+      "sortable": true
+    },
+    {
+      "id": "long-short",
+      "title": "Long sound goes short",
+      "hint": "A long ee sound becomes a short e, and often a t is added: weep, wept.",
+      "sortable": true
+    },
+    {
+      "id": "d-t",
+      "title": "d changes to t",
+      "hint": "The d at the end changes to t.",
+      "sortable": true
+    },
+    {
+      "id": "run-come",
+      "title": "Back to the start",
+      "hint": "The past changes, but after has or have it goes back to the first form.",
+      "sortable": true
+    },
+    {
+      "id": "ell-old",
+      "title": "-ell to -old",
+      "hint": "The -ell changes to -old.",
+      "sortable": true
+    },
+    {
+      "id": "ind-ound",
+      "title": "-ind to -ound",
+      "hint": "The -ind changes to -ound.",
+      "sortable": true
+    },
+    {
+      "id": "and-ood",
+      "title": "-and to -ood",
+      "hint": "The -and changes to -ood.",
+      "sortable": true
+    },
+    {
+      "id": "i-u",
+      "title": "i changes to u",
+      "hint": "The i changes to u: swing, swung.",
+      "sortable": true
+    },
+    {
+      "id": "ay-aid",
+      "title": "-ay to -aid",
+      "hint": "The -ay changes to -aid: lay, laid.",
+      "sortable": true
+    },
+    {
+      "id": "alone",
+      "title": "Learn on their own",
+      "hint": "These verbs do not follow a pattern. Learn them one by one.",
+      "sortable": false
+    }
+  ],
+  "verbs": [
+    {
+      "id": "cut",
+      "base": "cut",
+      "past": [
+        "cut"
+      ],
+      "participle": [
+        "cut"
+      ],
+      "family": "no-change",
+      "level": 1,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "cutted",
+        "pastPlusEd": "cutted"
+      },
+      "choiceOnly": true,
+      "reviewed": true
+    },
+    {
+      "id": "put",
+      "base": "put",
+      "past": [
+        "put"
+      ],
+      "participle": [
+        "put"
+      ],
+      "family": "no-change",
+      "level": 1,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "putted",
+        "pastPlusEd": "putted"
+      },
+      "choiceOnly": true,
+      "reviewed": true
+    },
+    {
+      "id": "hit",
+      "base": "hit",
+      "past": [
+        "hit"
+      ],
+      "participle": [
+        "hit"
+      ],
+      "family": "no-change",
+      "level": 1,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "hitted",
+        "pastPlusEd": "hitted"
+      },
+      "choiceOnly": true,
+      "reviewed": true
+    },
+    {
+      "id": "let",
+      "base": "let",
+      "past": [
+        "let"
+      ],
+      "participle": [
+        "let"
+      ],
+      "family": "no-change",
+      "level": 1,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "letted",
+        "pastPlusEd": "letted"
+      },
+      "choiceOnly": true,
+      "reviewed": true
+    },
+    {
+      "id": "set",
+      "base": "set",
+      "past": [
+        "set"
+      ],
+      "participle": [
+        "set"
+      ],
+      "family": "no-change",
+      "level": 1,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "setted",
+        "pastPlusEd": "setted"
+      },
+      "choiceOnly": true,
+      "reviewed": true
+    },
+    {
+      "id": "shut",
+      "base": "shut",
+      "past": [
+        "shut"
+      ],
+      "participle": [
+        "shut"
+      ],
+      "family": "no-change",
+      "level": 1,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "shutted",
+        "pastPlusEd": "shutted"
+      },
+      "choiceOnly": true,
+      "reviewed": true
+    },
+    {
+      "id": "hurt",
+      "base": "hurt",
+      "past": [
+        "hurt"
+      ],
+      "participle": [
+        "hurt"
+      ],
+      "family": "no-change",
+      "level": 2,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "hurted",
+        "pastPlusEd": "hurted"
+      },
+      "choiceOnly": true,
+      "reviewed": true
+    },
+    {
+      "id": "cost",
+      "base": "cost",
+      "past": [
+        "cost"
+      ],
+      "participle": [
+        "cost"
+      ],
+      "family": "no-change",
+      "level": 2,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "costed",
+        "pastPlusEd": "costed"
+      },
+      "choiceOnly": true,
+      "reviewed": true
+    },
+    {
+      "id": "spread",
+      "base": "spread",
+      "past": [
+        "spread"
+      ],
+      "participle": [
+        "spread"
+      ],
+      "family": "no-change",
+      "level": 2,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "spreaded",
+        "pastPlusEd": "spreaded"
+      },
+      "choiceOnly": true,
+      "reviewed": true
+    },
+    {
+      "id": "burst",
+      "base": "burst",
+      "past": [
+        "burst"
+      ],
+      "participle": [
+        "burst"
+      ],
+      "family": "no-change",
+      "level": 2,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "bursted",
+        "pastPlusEd": "bursted"
+      },
+      "choiceOnly": true,
+      "reviewed": true
+    },
+    {
+      "id": "bring",
+      "base": "bring",
+      "past": [
+        "brought"
+      ],
+      "participle": [
+        "brought"
+      ],
+      "family": "ought-aught",
+      "level": 1,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {
+        "brung": "That is not Standard English. In Standard English we say brought.",
+        "brang": "That is not Standard English. In Standard English we say brought."
+      },
+      "wrongForms": {
+        "overgeneralised": "bringed",
+        "pastPlusEd": "broughted"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "buy",
+      "base": "buy",
+      "past": [
+        "bought"
+      ],
+      "participle": [
+        "bought"
+      ],
+      "family": "ought-aught",
+      "level": 1,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "buyed",
+        "pastPlusEd": "boughted"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "think",
+      "base": "think",
+      "past": [
+        "thought"
+      ],
+      "participle": [
+        "thought"
+      ],
+      "family": "ought-aught",
+      "level": 1,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "thinked",
+        "pastPlusEd": "thoughted"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "catch",
+      "base": "catch",
+      "past": [
+        "caught"
+      ],
+      "participle": [
+        "caught"
+      ],
+      "family": "ought-aught",
+      "level": 1,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "catched",
+        "pastPlusEd": "caughted"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "teach",
+      "base": "teach",
+      "past": [
+        "taught"
+      ],
+      "participle": [
+        "taught"
+      ],
+      "family": "ought-aught",
+      "level": 2,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "teached",
+        "pastPlusEd": "taughted"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "fight",
+      "base": "fight",
+      "past": [
+        "fought"
+      ],
+      "participle": [
+        "fought"
+      ],
+      "family": "ought-aught",
+      "level": 2,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "fighted",
+        "pastPlusEd": "foughted"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "seek",
+      "base": "seek",
+      "past": [
+        "sought"
+      ],
+      "participle": [
+        "sought"
+      ],
+      "family": "ought-aught",
+      "level": 3,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "seeked",
+        "pastPlusEd": "soughted"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "sing",
+      "base": "sing",
+      "past": [
+        "sang"
+      ],
+      "participle": [
+        "sung"
+      ],
+      "family": "i-a-u",
+      "level": 1,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "singed",
+        "pastPlusEd": "sanged"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "drink",
+      "base": "drink",
+      "past": [
+        "drank"
+      ],
+      "participle": [
+        "drunk"
+      ],
+      "family": "i-a-u",
+      "level": 1,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "drinked",
+        "pastPlusEd": "dranked"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "swim",
+      "base": "swim",
+      "past": [
+        "swam"
+      ],
+      "participle": [
+        "swum"
+      ],
+      "family": "i-a-u",
+      "level": 1,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "swimmed",
+        "pastPlusEd": "swammed"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "begin",
+      "base": "begin",
+      "past": [
+        "began"
+      ],
+      "participle": [
+        "begun"
+      ],
+      "family": "i-a-u",
+      "level": 1,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "beginned",
+        "pastPlusEd": "beganed"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "ring",
+      "base": "ring",
+      "past": [
+        "rang"
+      ],
+      "participle": [
+        "rung"
+      ],
+      "family": "i-a-u",
+      "level": 2,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "ringed",
+        "pastPlusEd": "ranged"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "sink",
+      "base": "sink",
+      "past": [
+        "sank"
+      ],
+      "participle": [
+        "sunk"
+      ],
+      "family": "i-a-u",
+      "level": 2,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "sinked",
+        "pastPlusEd": "sanked"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "spring",
+      "base": "spring",
+      "past": [
+        "sprang"
+      ],
+      "participle": [
+        "sprung"
+      ],
+      "family": "i-a-u",
+      "level": 3,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "springed",
+        "pastPlusEd": "spranged"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "grow",
+      "base": "grow",
+      "past": [
+        "grew"
+      ],
+      "participle": [
+        "grown"
+      ],
+      "family": "ew-own",
+      "level": 1,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "growed",
+        "pastPlusEd": "grewed"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "know",
+      "base": "know",
+      "past": [
+        "knew"
+      ],
+      "participle": [
+        "known"
+      ],
+      "family": "ew-own",
+      "level": 1,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "knowed",
+        "pastPlusEd": "knewed"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "throw",
+      "base": "throw",
+      "past": [
+        "threw"
+      ],
+      "participle": [
+        "thrown"
+      ],
+      "family": "ew-own",
+      "level": 1,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "throwed",
+        "pastPlusEd": "threwed"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "fly",
+      "base": "fly",
+      "past": [
+        "flew"
+      ],
+      "participle": [
+        "flown"
+      ],
+      "family": "ew-own",
+      "level": 1,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "flied",
+        "pastPlusEd": "flewed"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "blow",
+      "base": "blow",
+      "past": [
+        "blew"
+      ],
+      "participle": [
+        "blown"
+      ],
+      "family": "ew-own",
+      "level": 2,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "blowed",
+        "pastPlusEd": "blewed"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "draw",
+      "base": "draw",
+      "past": [
+        "drew"
+      ],
+      "participle": [
+        "drawn"
+      ],
+      "family": "ew-own",
+      "level": 2,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "drawed",
+        "pastPlusEd": "drewed"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "take",
+      "base": "take",
+      "past": [
+        "took"
+      ],
+      "participle": [
+        "taken"
+      ],
+      "family": "en",
+      "level": 1,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "taked",
+        "pastPlusEd": "tooked"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "give",
+      "base": "give",
+      "past": [
+        "gave"
+      ],
+      "participle": [
+        "given"
+      ],
+      "family": "en",
+      "level": 1,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "gived",
+        "pastPlusEd": "gaved"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "eat",
+      "base": "eat",
+      "past": [
+        "ate"
+      ],
+      "participle": [
+        "eaten"
+      ],
+      "family": "en",
+      "level": 1,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "eated",
+        "pastPlusEd": "ated"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "fall",
+      "base": "fall",
+      "past": [
+        "fell"
+      ],
+      "participle": [
+        "fallen"
+      ],
+      "family": "en",
+      "level": 1,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "falled",
+        "pastPlusEd": "felled"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "write",
+      "base": "write",
+      "past": [
+        "wrote"
+      ],
+      "participle": [
+        "written"
+      ],
+      "family": "en",
+      "level": 1,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "writed",
+        "pastPlusEd": "wroted"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "ride",
+      "base": "ride",
+      "past": [
+        "rode"
+      ],
+      "participle": [
+        "ridden"
+      ],
+      "family": "en",
+      "level": 2,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "rided",
+        "pastPlusEd": "roded"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "drive",
+      "base": "drive",
+      "past": [
+        "drove"
+      ],
+      "participle": [
+        "driven"
+      ],
+      "family": "en",
+      "level": 2,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "drived",
+        "pastPlusEd": "droved"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "break",
+      "base": "break",
+      "past": [
+        "broke"
+      ],
+      "participle": [
+        "broken"
+      ],
+      "family": "en",
+      "level": 2,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "breaked",
+        "pastPlusEd": "broked"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "speak",
+      "base": "speak",
+      "past": [
+        "spoke"
+      ],
+      "participle": [
+        "spoken"
+      ],
+      "family": "en",
+      "level": 2,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "speaked",
+        "pastPlusEd": "spoked"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "choose",
+      "base": "choose",
+      "past": [
+        "chose"
+      ],
+      "participle": [
+        "chosen"
+      ],
+      "family": "en",
+      "level": 2,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "choosed",
+        "pastPlusEd": "chosed"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "forget",
+      "base": "forget",
+      "past": [
+        "forgot"
+      ],
+      "participle": [
+        "forgotten"
+      ],
+      "family": "en",
+      "level": 2,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "forgetted",
+        "pastPlusEd": "forgoted"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "shake",
+      "base": "shake",
+      "past": [
+        "shook"
+      ],
+      "participle": [
+        "shaken"
+      ],
+      "family": "en",
+      "level": 2,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "shaked",
+        "pastPlusEd": "shooked"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "steal",
+      "base": "steal",
+      "past": [
+        "stole"
+      ],
+      "participle": [
+        "stolen"
+      ],
+      "family": "en",
+      "level": 3,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "stealed",
+        "pastPlusEd": "stoled"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "freeze",
+      "base": "freeze",
+      "past": [
+        "froze"
+      ],
+      "participle": [
+        "frozen"
+      ],
+      "family": "en",
+      "level": 3,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "freezed",
+        "pastPlusEd": "frozed"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "wake",
+      "base": "wake",
+      "past": [
+        "woke"
+      ],
+      "participle": [
+        "woken"
+      ],
+      "family": "en",
+      "level": 3,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "waked",
+        "pastPlusEd": "woked"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "rise",
+      "base": "rise",
+      "past": [
+        "rose"
+      ],
+      "participle": [
+        "risen"
+      ],
+      "family": "en",
+      "level": 3,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "rised",
+        "pastPlusEd": "rosed"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "hide",
+      "base": "hide",
+      "past": [
+        "hid"
+      ],
+      "participle": [
+        "hidden"
+      ],
+      "family": "en",
+      "level": 3,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "hided",
+        "pastPlusEd": "hidded"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "bite",
+      "base": "bite",
+      "past": [
+        "bit"
+      ],
+      "participle": [
+        "bitten"
+      ],
+      "family": "en",
+      "level": 3,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "bited",
+        "pastPlusEd": "bitted"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "wear",
+      "base": "wear",
+      "past": [
+        "wore"
+      ],
+      "participle": [
+        "worn"
+      ],
+      "family": "ore-orn",
+      "level": 2,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "weared",
+        "pastPlusEd": "wored"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "tear",
+      "base": "tear",
+      "past": [
+        "tore"
+      ],
+      "participle": [
+        "torn"
+      ],
+      "family": "ore-orn",
+      "level": 2,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "teared",
+        "pastPlusEd": "tored"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "sleep",
+      "base": "sleep",
+      "past": [
+        "slept"
+      ],
+      "participle": [
+        "slept"
+      ],
+      "family": "long-short",
+      "level": 1,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "sleeped",
+        "pastPlusEd": "slepted"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "keep",
+      "base": "keep",
+      "past": [
+        "kept"
+      ],
+      "participle": [
+        "kept"
+      ],
+      "family": "long-short",
+      "level": 1,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "keeped",
+        "pastPlusEd": "kepted"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "feel",
+      "base": "feel",
+      "past": [
+        "felt"
+      ],
+      "participle": [
+        "felt"
+      ],
+      "family": "long-short",
+      "level": 1,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "feeled",
+        "pastPlusEd": "felted"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "leave",
+      "base": "leave",
+      "past": [
+        "left"
+      ],
+      "participle": [
+        "left"
+      ],
+      "family": "long-short",
+      "level": 1,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "leaved",
+        "pastPlusEd": "lefted"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "meet",
+      "base": "meet",
+      "past": [
+        "met"
+      ],
+      "participle": [
+        "met"
+      ],
+      "family": "long-short",
+      "level": 1,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "meeted",
+        "pastPlusEd": "metted"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "lead",
+      "base": "lead",
+      "past": [
+        "led"
+      ],
+      "participle": [
+        "led"
+      ],
+      "family": "long-short",
+      "level": 2,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "leaded",
+        "pastPlusEd": "ledded"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "feed",
+      "base": "feed",
+      "past": [
+        "fed"
+      ],
+      "participle": [
+        "fed"
+      ],
+      "family": "long-short",
+      "level": 2,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "feeded",
+        "pastPlusEd": "fedded"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "sweep",
+      "base": "sweep",
+      "past": [
+        "swept"
+      ],
+      "participle": [
+        "swept"
+      ],
+      "family": "long-short",
+      "level": 2,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "sweeped",
+        "pastPlusEd": "swepted"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "creep",
+      "base": "creep",
+      "past": [
+        "crept"
+      ],
+      "participle": [
+        "crept"
+      ],
+      "family": "long-short",
+      "level": 3,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "creeped",
+        "pastPlusEd": "crepted"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "bleed",
+      "base": "bleed",
+      "past": [
+        "bled"
+      ],
+      "participle": [
+        "bled"
+      ],
+      "family": "long-short",
+      "level": 3,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "bleeded",
+        "pastPlusEd": "bledded"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "send",
+      "base": "send",
+      "past": [
+        "sent"
+      ],
+      "participle": [
+        "sent"
+      ],
+      "family": "d-t",
+      "level": 2,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "sended",
+        "pastPlusEd": "sented"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "spend",
+      "base": "spend",
+      "past": [
+        "spent"
+      ],
+      "participle": [
+        "spent"
+      ],
+      "family": "d-t",
+      "level": 2,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "spended",
+        "pastPlusEd": "spented"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "build",
+      "base": "build",
+      "past": [
+        "built"
+      ],
+      "participle": [
+        "built"
+      ],
+      "family": "d-t",
+      "level": 2,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "builded",
+        "pastPlusEd": "builted"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "lend",
+      "base": "lend",
+      "past": [
+        "lent"
+      ],
+      "participle": [
+        "lent"
+      ],
+      "family": "d-t",
+      "level": 2,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "lended",
+        "pastPlusEd": "lented"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "bend",
+      "base": "bend",
+      "past": [
+        "bent"
+      ],
+      "participle": [
+        "bent"
+      ],
+      "family": "d-t",
+      "level": 2,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "bended",
+        "pastPlusEd": "bented"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "run",
+      "base": "run",
+      "past": [
+        "ran"
+      ],
+      "participle": [
+        "run"
+      ],
+      "family": "run-come",
+      "level": 1,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "runned",
+        "pastPlusEd": "ranned"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "come",
+      "base": "come",
+      "past": [
+        "came"
+      ],
+      "participle": [
+        "come"
+      ],
+      "family": "run-come",
+      "level": 1,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "comed",
+        "pastPlusEd": "camed"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "become",
+      "base": "become",
+      "past": [
+        "became"
+      ],
+      "participle": [
+        "become"
+      ],
+      "family": "run-come",
+      "level": 2,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "becomed",
+        "pastPlusEd": "becamed"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "tell",
+      "base": "tell",
+      "past": [
+        "told"
+      ],
+      "participle": [
+        "told"
+      ],
+      "family": "ell-old",
+      "level": 1,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "telled",
+        "pastPlusEd": "tolded"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "sell",
+      "base": "sell",
+      "past": [
+        "sold"
+      ],
+      "participle": [
+        "sold"
+      ],
+      "family": "ell-old",
+      "level": 1,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "selled",
+        "pastPlusEd": "solded"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "find",
+      "base": "find",
+      "past": [
+        "found"
+      ],
+      "participle": [
+        "found"
+      ],
+      "family": "ind-ound",
+      "level": 1,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "finded",
+        "pastPlusEd": "founded"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "bind",
+      "base": "bind",
+      "past": [
+        "bound"
+      ],
+      "participle": [
+        "bound"
+      ],
+      "family": "ind-ound",
+      "level": 3,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "binded",
+        "pastPlusEd": "bounded"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "grind",
+      "base": "grind",
+      "past": [
+        "ground"
+      ],
+      "participle": [
+        "ground"
+      ],
+      "family": "ind-ound",
+      "level": 3,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "grinded",
+        "pastPlusEd": "grounded"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "stand",
+      "base": "stand",
+      "past": [
+        "stood"
+      ],
+      "participle": [
+        "stood"
+      ],
+      "family": "and-ood",
+      "level": 1,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "standed",
+        "pastPlusEd": "stooded"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "understand",
+      "base": "understand",
+      "past": [
+        "understood"
+      ],
+      "participle": [
+        "understood"
+      ],
+      "family": "and-ood",
+      "level": 2,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "understanded",
+        "pastPlusEd": "understooded"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "dig",
+      "base": "dig",
+      "past": [
+        "dug"
+      ],
+      "participle": [
+        "dug"
+      ],
+      "family": "i-u",
+      "level": 2,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "digged",
+        "pastPlusEd": "dugged"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "stick",
+      "base": "stick",
+      "past": [
+        "stuck"
+      ],
+      "participle": [
+        "stuck"
+      ],
+      "family": "i-u",
+      "level": 2,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "sticked",
+        "pastPlusEd": "stucked"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "pay",
+      "base": "pay",
+      "past": [
+        "paid"
+      ],
+      "participle": [
+        "paid"
+      ],
+      "family": "ay-aid",
+      "level": 2,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "payed",
+        "pastPlusEd": "paided"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "say",
+      "base": "say",
+      "past": [
+        "said"
+      ],
+      "participle": [
+        "said"
+      ],
+      "family": "ay-aid",
+      "level": 1,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "sayed",
+        "pastPlusEd": "saided"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "be",
+      "base": "be",
+      "past": [
+        "was",
+        "were"
+      ],
+      "participle": [
+        "been"
+      ],
+      "family": "alone",
+      "level": 1,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {},
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "have",
+      "base": "have",
+      "past": [
+        "had"
+      ],
+      "participle": [
+        "had"
+      ],
+      "family": "alone",
+      "level": 1,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "haved",
+        "pastPlusEd": "hadded"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "do",
+      "base": "do",
+      "past": [
+        "did"
+      ],
+      "participle": [
+        "done"
+      ],
+      "family": "alone",
+      "level": 1,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "doed",
+        "pastPlusEd": "didded"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "go",
+      "base": "go",
+      "past": [
+        "went"
+      ],
+      "participle": [
+        "gone"
+      ],
+      "family": "alone",
+      "level": 1,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "goed",
+        "pastPlusEd": "wented"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "make",
+      "base": "make",
+      "past": [
+        "made"
+      ],
+      "participle": [
+        "made"
+      ],
+      "family": "alone",
+      "level": 1,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "maked",
+        "pastPlusEd": "maded"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "get",
+      "base": "get",
+      "past": [
+        "got"
+      ],
+      "participle": [
+        "got"
+      ],
+      "family": "alone",
+      "level": 1,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {
+        "gotten": "Gotten is used in American English. In British English we say got."
+      },
+      "wrongForms": {
+        "overgeneralised": "getted",
+        "pastPlusEd": "gotted"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "see",
+      "base": "see",
+      "past": [
+        "saw"
+      ],
+      "participle": [
+        "seen"
+      ],
+      "family": "alone",
+      "level": 1,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "seed",
+        "pastPlusEd": "sawed"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "hold",
+      "base": "hold",
+      "past": [
+        "held"
+      ],
+      "participle": [
+        "held"
+      ],
+      "family": "alone",
+      "level": 2,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "holded",
+        "pastPlusEd": "helded"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "win",
+      "base": "win",
+      "past": [
+        "won"
+      ],
+      "participle": [
+        "won"
+      ],
+      "family": "alone",
+      "level": 1,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "winned",
+        "pastPlusEd": "wonned"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "lose",
+      "base": "lose",
+      "past": [
+        "lost"
+      ],
+      "participle": [
+        "lost"
+      ],
+      "family": "alone",
+      "level": 1,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "losed",
+        "pastPlusEd": "losted"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "shoot",
+      "base": "shoot",
+      "past": [
+        "shot"
+      ],
+      "participle": [
+        "shot"
+      ],
+      "family": "alone",
+      "level": 2,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "shooted",
+        "pastPlusEd": "shotted"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "hear",
+      "base": "hear",
+      "past": [
+        "heard"
+      ],
+      "participle": [
+        "heard"
+      ],
+      "family": "alone",
+      "level": 1,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "heared",
+        "pastPlusEd": "hearded"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "mean",
+      "base": "mean",
+      "past": [
+        "meant"
+      ],
+      "participle": [
+        "meant"
+      ],
+      "family": "alone",
+      "level": 2,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "meaned",
+        "pastPlusEd": "meanted"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "sit",
+      "base": "sit",
+      "past": [
+        "sat"
+      ],
+      "participle": [
+        "sat"
+      ],
+      "family": "alone",
+      "level": 1,
+      "objectives": [
+        "EN3-VRB-2",
+        "EN3-VRB-3"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {
+        "overgeneralised": "sitted",
+        "pastPlusEd": "satted"
+      },
+      "choiceOnly": false,
+      "reviewed": true
+    },
+    {
+      "id": "read",
+      "base": "read",
+      "past": [
+        "read"
+      ],
+      "participle": [
+        "read"
+      ],
+      "family": "no-change",
+      "level": 2,
+      "objectives": [
+        "EN3-VRB-2"
+      ],
+      "accept": {},
+      "notes": {},
+      "wrongForms": {},
+      "choiceOnly": true,
+      "itemsAllowed": false,
+      "reviewed": true,
+      "noteCard": "Read looks the same in the past, but it sounds different. Today I read (it sounds like reed). Yesterday I read (it sounds like red)."
+    }
+  ],
+  "excluded": [
+    {
+      "id": "learn",
+      "reason": "Two accepted past forms (for example learnt and learned). Left out until the school decides which to accept."
+    },
+    {
+      "id": "dream",
+      "reason": "Two accepted past forms (for example learnt and learned). Left out until the school decides which to accept."
+    },
+    {
+      "id": "burn",
+      "reason": "Two accepted past forms (for example learnt and learned). Left out until the school decides which to accept."
+    },
+    {
+      "id": "spell",
+      "reason": "Two accepted past forms (for example learnt and learned). Left out until the school decides which to accept."
+    },
+    {
+      "id": "smell",
+      "reason": "Two accepted past forms (for example learnt and learned). Left out until the school decides which to accept."
+    },
+    {
+      "id": "spill",
+      "reason": "Two accepted past forms (for example learnt and learned). Left out until the school decides which to accept."
+    }
+  ]
+}
